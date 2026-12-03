@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-02T08:17:11Z",
+  "generated_at": "2026-12-03T08:17:06Z",
   "merchant_report_date": "2026-11-23",
-  "brands": 4934,
-  "in_stock_bestsellers": 6431,
-  "suggestions": 24289,
-  "products": 15838,
-  "tolerance_brands": 1527,
-  "priced_brands": 1526,
+  "brands": 5159,
+  "in_stock_bestsellers": 7192,
+  "suggestions": 29042,
+  "products": 19051,
+  "tolerance_brands": 1529,
+  "priced_brands": 1528,
   "quality": "ok",
   "quality_reasons": []
 }
