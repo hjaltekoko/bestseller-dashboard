@@ -61,7 +61,7 @@ Apparel & Accessories,85,63,HIGH,FLAT,UGG Kids Classic Ultra Mini,UGG,Apparel & 
 Apparel & Accessories,86,130,HIGH,RISER,OBJECT knit Balaclava Women,Object,Apparel & Accessories > Clothing Accessories > Balaclavas,"05715605539132,05715358988560,05715430629800",NOT_IN_INVENTORY
 Apparel & Accessories,88,102,HIGH,RISER,Dico Copenhagen Women's julia Boot,D-Co Copenhagen,Apparel & Accessories > Shoes,"05713266073569,05713266073576,05713266080376",IN_STOCK
 Apparel & Accessories,89,95,HIGH,RISER,ASICS Men's Gel-NYC,ASICS,Apparel & Accessories > Shoes,"04571633853746,04571633837739,04571633854736",NOT_IN_INVENTORY
-Apparel & Accessories,94,39,HIGH,FLAT,KEATON ULD FRAKKE NN - LifeStyle Hedensted,Neo Noir,Apparel & Accessories > Clothing > Outerwear > Coats & Jackets,"05715641500110,05715641500103,05715641500073",NOT_IN_INVENTORY
+Apparel & Accessories,94,39,HIGH,FLAT,KEATON ULD FRAKKE NN - LifeStyle Hedensted,Neo Noir,Apparel & Accessories > Clothing > Outerwear > Coats & Jackets,"05715641500110,05715641500103,05715641500073",IN_STOCK
 Apparel & Accessories,95,0,HIGH,RELATIVE_DEMAND_CHANGE_TYPE_ENUM_UNSPECIFIED,adidas Men's Adizero EVO SL 2 Running Shoes,adidas,Apparel & Accessories > Shoes,"04069997679114,04071124637874,04071124641604",NOT_IN_INVENTORY
 Apparel & Accessories,97,79,HIGH,FLAT,Birkenstock Women's Zermatt Shearling,Birkenstock,Apparel & Accessories > Shoes,"04039854685572,04039854684292,04039854683530",IN_STOCK
 Apparel & Accessories,98,73,HIGH,FLAT,New BALANCE 740,New Balance,Apparel & Accessories > Shoes,"00199062966727,00198687976913,00198686085562",NOT_IN_INVENTORY
@@ -233,8 +233,8 @@ Apparel & Accessories,391,833,MEDIUM,RISER,Willach Hiking Shoes Black Tumbled Le
 Apparel & Accessories,392,756,MEDIUM,RISER,Nike Men's Mercurial Superfly 11 Elite FG Soccer Cleats,Nike,Apparel & Accessories > Shoes,"00198729689221,00198958745538,00198958736734",IN_STOCK
 Apparel & Accessories,393,284,MEDIUM,FLAT,adidas Terrex Snow CF Climawarm Winter Kids Shoes,adidas,Apparel & Accessories > Shoes,"04068803770700,04068803769421,04068803770687",NOT_IN_INVENTORY
 Apparel & Accessories,394,226,MEDIUM,FLAT,Salomon Everyday Crew 3-Pack Socks,Salomon,Apparel & Accessories > Clothing > Underwear & Socks > Socks,"00195751287937,00195751287920,00195751286992",NOT_IN_INVENTORY
-Apparel & Accessories,395,474,MEDIUM,RISER,ASICS Women's Gel-Nimbus 28,ASICS,Apparel & Accessories > Shoes,"04571633379246,04571633339479,04571633773648",NOT_IN_INVENTORY
-Apparel & Accessories,396,557,MEDIUM,RISER,Under Armour Men's Sportstyle Left Chest Short Sleeve T-Shirt,Under Armour,Apparel & Accessories > Clothing > Shirts & Tops,"00198635868871,00198635869243,00192007419227",IN_STOCK
+Apparel & Accessories,395,474,MEDIUM,RISER,ASICS Women's Gel-Nimbus 28,ASICS,Apparel & Accessories > Shoes,"04571633379246,04571633339479,04571633773648",IN_STOCK
+Apparel & Accessories,396,557,MEDIUM,RISER,Under Armour Men's Sportstyle Left Chest Short Sleeve T-Shirt,Under Armour,Apparel & Accessories > Clothing > Shirts & Tops,"00198635868871,00198635869243,00192007419227",NOT_IN_INVENTORY
 Apparel & Accessories,398,565,MEDIUM,RISER,Hoka Ora Recovery Slide 3,Hoka One One,Apparel & Accessories > Shoes,"00196565198808,00196565198877,00196565198891",NOT_IN_INVENTORY
 Apparel & Accessories,400,388,MEDIUM,RISER,Hestra Army Leather Heli Ski Glove,Hestra,Apparel & Accessories > Clothing Accessories > Gloves & Mittens,"07332540613987,07332540613994,07332540614014",NOT_IN_INVENTORY
 Apparel & Accessories,401,1252,MEDIUM,RISER,Womens adidas Originals Loose Check Track Pants,adidas,Apparel & Accessories > Clothing > Pants,"04069994184758,04069994184697,04069994184734",NOT_IN_INVENTORY
@@ -327,7 +327,7 @@ Apparel & Accessories,555,223,LOW,SINKER,DBU-Alis 26 Jersey S KIDS/S,Hummel,Appa
 Apparel & Accessories,559,561,LOW,FLAT,Polo Ralph Lauren Men's Gorham Down Jacket,Ralph Lauren,Apparel & Accessories > Clothing > Outerwear > Coats & Jackets,"03616853019914,03616852889686,03616853015749",IN_STOCK
 Apparel & Accessories,562,645,LOW,FLAT,Under Armour Men's Rival Woven Windbreaker,Under Armour,Apparel & Accessories > Clothing > Outerwear > Coats & Jackets,"00197779852371,00197779852807,00197779853200",NOT_IN_INVENTORY
 Apparel & Accessories,563,333,LOW,SINKER,Women's coat Ichi IHGaziva Ja3,Ichi,Apparel & Accessories > Clothing > Outerwear > Coats & Jackets,"05715880188636,05715880188742,05715880188698",IN_STOCK
-Apparel & Accessories,566,596,LOW,FLAT,Stacy Bag - Black - Handbag - SILFEN Studio,SILFEN,"Apparel & Accessories > Handbags, Wallets & Cases > Handbags","05740009108158,05740009108141",NOT_IN_INVENTORY
+Apparel & Accessories,566,596,LOW,FLAT,Stacy Bag - Black - Handbag - SILFEN Studio,SILFEN,"Apparel & Accessories > Handbags, Wallets & Cases > Handbags","05740009108158,05740009108141",IN_STOCK
 Apparel & Accessories,570,539,LOW,FLAT,Hype The Detail Tight Logo,HYPE.,Apparel & Accessories > Clothing > Underwear & Socks > Hosiery,"05701480682032,05709405015019,05701480679797",IN_STOCK
 Apparel & Accessories,571,703,LOW,FLAT,Slides H2O Trek,H2O - Sportswear,Apparel & Accessories > Shoes,"05711891359911,05711891360092,05711891212933",NOT_IN_INVENTORY
 Apparel & Accessories,572,396,LOW,FLAT,Womens Hunkemöller soft fleece Bathrobe,Hunkemöller,Apparel & Accessories > Clothing > Sleepwear & Loungewear > Robes,"08720991900128,08720991900111,08720991900135",IN_STOCK
@@ -531,7 +531,7 @@ Apparel & Accessories,929,956,LOW,FLAT,liiteguard Ultralight Sports socks,Liiteg
 Apparel & Accessories,930,3938,LOW,RISER,Playboy Baker Black Leather,Playboy,Apparel & Accessories > Shoes,"05710821650647,05710821650630,05710821650692",IN_STOCK
 Apparel & Accessories,931,1712,LOW,RISER,Matinique Mabullmer LONG Classic coat Men's,Matinique,Apparel & Accessories > Clothing > Outerwear > Coats & Jackets,"05715751826063,05715751825936,05715751673483",IN_STOCK
 Apparel & Accessories,933,560,LOW,FLAT,Ralph Lauren Boys Long Sleeve T-Shirt,Ralph Lauren,Apparel & Accessories > Clothing > Shirts & Tops,"03616858184662,03616531590896,03616858184655",NOT_IN_INVENTORY
-Apparel & Accessories,935,1805,LOW,RISER,LUNNA CHECK NN - LifeStyle Hedensted,Neo Noir,Apparel & Accessories > Clothing > Skirts,"05715641628449,05715641628456,05715641409321",OUT_OF_STOCK
+Apparel & Accessories,935,1805,LOW,RISER,LUNNA CHECK NN - LifeStyle Hedensted,Neo Noir,Apparel & Accessories > Clothing > Skirts,"05715641628449,05715641628456,05715641409321",IN_STOCK
 Apparel & Accessories,937,687,LOW,FLAT,Women's coat KAFFE Fanny,Kaffe,Apparel & Accessories > Clothing > Outerwear > Coats & Jackets,"05715375783742,05715752595883,05715752595913",NOT_IN_INVENTORY
 Apparel & Accessories,938,1174,LOW,RISER,Ugg Men's Scuff,UGG,Apparel & Accessories > Shoes,"00191142828284,00191142828543,00191142828291",IN_STOCK
 Apparel & Accessories,939,638,LOW,FLAT,Björn Borg Core Flannel Pyjama Pants,Björn Borg,Apparel & Accessories > Clothing > Sleepwear & Loungewear > Pajamas,"07321465963895,07321465781499,07310225042901",NOT_IN_INVENTORY
@@ -649,7 +649,7 @@ Apparel & Accessories,1143,1633,LOW,RISER,FLEUR DRAPY SATIN BLUSE NN,Neo Noir,Ap
 Apparel & Accessories,1144,877,LOW,FLAT,Woman Object Wide Leg tailored Pants,Object,Apparel & Accessories > Clothing > Pants,"05713787472285,05715361846581,05715361846611",IN_STOCK
 Apparel & Accessories,1145,1177,LOW,RISER,Skechers Womens Graceful Get Connected,Skechers,Apparel & Accessories > Shoes,"00191665877783,00191665877806,00191665877769",NOT_IN_INVENTORY
 Apparel & Accessories,1146,660,LOW,FLAT,Helly Hansen Kids' Lifa Merino Set,Helly Hansen,Apparel & Accessories > Clothing > Outfit Sets,"07042040265202,07042040664029,07042040664005",NOT_IN_INVENTORY
-Apparel & Accessories,1147,3051,LOW,RISER,adidas F50 Hyperfast League Laceless Firm Ground Soccer Cleats,adidas,Apparel & Accessories > Shoes,"04068818089729,04068818081907,04068818081921",OUT_OF_STOCK
+Apparel & Accessories,1147,3051,LOW,RISER,adidas F50 Hyperfast League Laceless Firm Ground Soccer Cleats,adidas,Apparel & Accessories > Shoes,"04068818089729,04068818081907,04068818081921",NOT_IN_INVENTORY
 Apparel & Accessories,1148,1576,LOW,RISER,Womens Hunkemöller super soft Boatneck Shirt With Cashmere,Hunkemöller,Apparel & Accessories > Clothing > Shirts & Tops,"08721522073809,08720991691118,08720991691101",IN_STOCK
 Apparel & Accessories,1150,737,LOW,FLAT,Hugo Boss Cotton Men T-Shirt,HUGO BOSS,Apparel & Accessories > Clothing > Shirts & Tops,"04043199009399,04043199014638,04043199009467",NOT_IN_INVENTORY
 Apparel & Accessories,1151,843,LOW,FLAT,The North Face Men's Back To Berkeley IV Textile Waterproof Boots,The North Face,Apparel & Accessories > Shoes,"00196573305205,00196573305458,00196573305274",NOT_IN_INVENTORY
@@ -665,7 +665,7 @@ Apparel & Accessories,1168,1525,LOW,RISER,Woman Pieces Blazer,PIECES,Apparel & A
 Apparel & Accessories,1169,5322,LOW,RISER,New Balance Men's Sport Essentials Fleece Crew Sweatshirt,New Balance,Apparel & Accessories > Clothing > Shirts & Tops,"00197375448985,00197375448923,00197375448978",NOT_IN_INVENTORY
 Apparel & Accessories,1171,364,LOW,FLAT,Hestra Women's Heli Ski Mitt,Hestra,Apparel & Accessories > Clothing Accessories > Gloves & Mittens,"07332540618036,07332540618029,07332540618012",NOT_IN_INVENTORY
 Apparel & Accessories,1172,867,LOW,FLAT,Women Södahl Changing Robe North L/XL,Södahl,Apparel & Accessories > Clothing > Outerwear > Coats & Jackets,"05722000371571,05722000381068,05722000381075",IN_STOCK
-Apparel & Accessories,1175,674,LOW,FLAT,Marcel Mini Check Coat Brown,Neo Noir,Apparel & Accessories > Clothing > Outerwear > Coats & Jackets,"05715641505726,05715641505733,05715641505740",OUT_OF_STOCK
+Apparel & Accessories,1175,674,LOW,FLAT,Marcel Mini Check Coat Brown,Neo Noir,Apparel & Accessories > Clothing > Outerwear > Coats & Jackets,"05715641505726,05715641505733,05715641505740",NOT_IN_INVENTORY
 Apparel & Accessories,1176,1196,LOW,RISER,Nike Men's Air Monarch IV,Nike,Apparel & Accessories > Shoes,"00885259556658,00198487218619,00198487239454",NOT_IN_INVENTORY
 Apparel & Accessories,1179,534,LOW,FLAT,women's New Era Balaclava MLB Knitted Tie Hood New york yankees,New Era,Apparel & Accessories > Clothing Accessories > Balaclavas,00199843934013,NOT_IN_INVENTORY
 Apparel & Accessories,1180,1541,LOW,RISER,Mads Nørgaard Women's Long Sleeve Tops,Mads Nørgaard,Apparel & Accessories > Clothing > Shirts & Tops,"05715131650936,05715131650950,05715131631744",IN_STOCK
@@ -834,7 +834,7 @@ Apparel & Accessories,1473,918,VERY_LOW,SINKER,NAME IT Pants 'NKFRetna' girl,NAM
 Apparel & Accessories,1476,1717,VERY_LOW,FLAT,Tracksuit Under Armour Men's EMEA,Under Armour,Apparel & Accessories > Clothing > Outfit Sets,"00194512217466,00196885405174,00194512217473",NOT_IN_INVENTORY
 Apparel & Accessories,1477,2103,VERY_LOW,FLAT,ONLY Jeans 'ONLOlivia' female,ONLY,Apparel & Accessories > Clothing > Pants,"05715831813037,05715910522560,05715910522539",NOT_IN_INVENTORY
 Apparel & Accessories,1479,2969,VERY_LOW,FLAT,Name it Knitted Pullover Christmas Unisex Jumper for kids,NAME IT,Apparel & Accessories > Clothing > Shirts & Tops,"05715953269330,05715953269378,05715953269415",NOT_IN_INVENTORY
-Apparel & Accessories,1481,517,VERY_LOW,SINKER,MCKINLEY Quilt Thermo Bukser,McKINLEY,Apparel & Accessories > Clothing > Pants,"05712100722960,05712100722984,05712100722991",OUT_OF_STOCK
+Apparel & Accessories,1481,517,VERY_LOW,SINKER,MCKINLEY Quilt Thermo Bukser,McKINLEY,Apparel & Accessories > Clothing > Pants,"05712100722960,05712100722984,05712100722991",NOT_IN_INVENTORY
 Apparel & Accessories,1483,1302,VERY_LOW,FLAT,Birkenstock Kids Arizona EVA,Birkenstock,Apparel & Accessories > Shoes,"04061416285029,04061416285142,04061416284985",IN_STOCK
 Apparel & Accessories,1486,3222,VERY_LOW,FLAT,Havaianas Top Flip,Havaianas,Apparel & Accessories > Shoes,"07890541601865,07891109486221,07891109635216",NOT_IN_INVENTORY
 Apparel & Accessories,1490,1090,VERY_LOW,FLAT,Jack & Jones Dave AM 633 High-Rise Selvage Wide Fit Jeans Men,JACK & JONES,Apparel & Accessories > Clothing > Pants,"05715947239080,05715947246279,05715947238908",IN_STOCK
@@ -869,7 +869,7 @@ Apparel & Accessories,1551,4038,VERY_LOW,FLAT,NA-KD Long Sleeve Mini Dress,NA-KD
 Apparel & Accessories,1553,598,VERY_LOW,SINKER,Birkenstock Boston Suede,Birkenstock,Apparel & Accessories > Shoes,"04061418806840,04013871104117,04013871055655",NOT_IN_INVENTORY
 Apparel & Accessories,1554,1722,VERY_LOW,FLAT,"Escalade Sports adidas Hairbands - Black, White, Solar Red",adidas,Apparel & Accessories > Clothing Accessories > Hair Accessories > Headbands,"00885652027274,00885652020121,00885652027298",NOT_IN_INVENTORY
 Apparel & Accessories,1556,1584,VERY_LOW,FLAT,Women's adidas Blousy Oversized Track Top,adidas,Apparel & Accessories > Clothing > Outerwear > Coats & Jackets,"04069994273216,04069994276927,04069994273131",NOT_IN_INVENTORY
-Apparel & Accessories,1557,1269,VERY_LOW,FLAT,Parajumpers Pharrell Jacket,Parajumpers,Apparel & Accessories > Clothing > Outerwear > Coats & Jackets,"08059382821293,08059382821309,08059382821323",OUT_OF_STOCK
+Apparel & Accessories,1557,1269,VERY_LOW,FLAT,Parajumpers Pharrell Jacket,Parajumpers,Apparel & Accessories > Clothing > Outerwear > Coats & Jackets,"08059382821293,08059382821309,08059382821323",IN_STOCK
 Apparel & Accessories,1558,1516,VERY_LOW,FLAT,Children Mikk-Line Thermal Boot,Mikk-Line,Apparel & Accessories > Shoes,"05715073768072,05715073768010,05715073768027",NOT_IN_INVENTORY
 Apparel & Accessories,1559,1410,VERY_LOW,FLAT,Helly Hansen Men's Heritage Pile Hoodie,Helly Hansen,Apparel & Accessories > Clothing > Shirts & Tops,"07040058034698,07040058034629,07040058239734",NOT_IN_INVENTORY
 Apparel & Accessories,1560,1305,VERY_LOW,FLAT,Womens New Balance White of Crew Socks 10 Pack,New Balance,Apparel & Accessories > Clothing > Underwear & Socks > Socks,"08718718028910,08718718028941,08718718028934",NOT_IN_INVENTORY
@@ -972,7 +972,7 @@ Apparel & Accessories,1755,876,VERY_LOW,SINKER,Name IT Pants 'Nkfsuraja' girl,NA
 Apparel & Accessories,1760,1121,VERY_LOW,FLAT,Buff Merino Heavyweight,Buff,Apparel & Accessories > Clothing Accessories > Neck Gaiters,"08428927176806,08428927535528,08428927404527",NOT_IN_INVENTORY
 Apparel & Accessories,1761,2945,VERY_LOW,FLAT,Haglöfs Korp Proof Jacket Men,Haglöfs,Apparel & Accessories > Clothing > Outerwear > Coats & Jackets,"07318841881348,07318841681290,07318841829968",NOT_IN_INVENTORY
 Apparel & Accessories,1764,1588,VERY_LOW,FLAT,Whistler Down coat Women's,Whistler,Apparel & Accessories > Clothing > Outerwear > Coats & Jackets,"05715571147089,05715571147096,05715041010271",NOT_IN_INVENTORY
-Apparel & Accessories,1766,2916,VERY_LOW,FLAT,Childrens adidas Rapid Court Mid Winterized Trainers,adidas,Apparel & Accessories > Shoes,"04067903023297,04067903023280,04067903023327",IN_STOCK
+Apparel & Accessories,1766,2916,VERY_LOW,FLAT,Childrens adidas Rapid Court Mid Winterized Trainers,adidas,Apparel & Accessories > Shoes,"04067903023297,04067903023280,04067903023327",OUT_OF_STOCK
 Apparel & Accessories,1769,1029,VERY_LOW,FLAT,Bareen Oversized Hoodie Logo Mand Cloudy Grey Kortærmede T-shirts Str,Bareen,Apparel & Accessories > Clothing > Shirts & Tops,"05740027822036,05740027822128,05740027822104",NOT_IN_INVENTORY
 Apparel & Accessories,1771,1036,VERY_LOW,FLAT,Rosemunde Top female brown plain colored size M,Rosemunde,Apparel & Accessories > Clothing > Shirts & Tops,"05704171834109,05715708326059,05715708363948",NOT_IN_INVENTORY
 Apparel & Accessories,1772,2009,VERY_LOW,FLAT,Sorel Women's Caribou,SOREL,Apparel & Accessories > Shoes,"00803298145435,00803298145428,00803298317252",NOT_IN_INVENTORY
@@ -1067,7 +1067,7 @@ Apparel & Accessories,1908,2689,VERY_LOW,FLAT,adidas Performance FC Copenhagen 2
 Apparel & Accessories,1911,4795,VERY_LOW,FLAT,Müsli Jasmin Blue Bathrobe - Baby and Kids' Bathrobes,Green Cotton,Apparel & Accessories > Clothing > Sleepwear & Loungewear > Robes,"05714139610928,05714139610935,05714139610942",NOT_IN_INVENTORY
 Apparel & Accessories,1915,2890,VERY_LOW,FLAT,Whistler Winter boots Women's,Whistler,Apparel & Accessories > Shoes,"05715738522971,05715738253110,05715571246089",NOT_IN_INVENTORY
 Apparel & Accessories,1916,2591,VERY_LOW,FLAT,"MP Denmark Christmas Hat, 51/53, Hats, Red - Beanie, Kids",MP Denmark,Apparel & Accessories > Clothing Accessories > Hats,"05712644313174,05712644313181",IN_STOCK
-Apparel & Accessories,1917,1939,VERY_LOW,FLAT,Decoy SET Pyjamas Women's,Decoy,Apparel & Accessories > Clothing > Sleepwear & Loungewear > Pajamas,"05701480710360,05701480710353,05701480710384",IN_STOCK
+Apparel & Accessories,1917,1939,VERY_LOW,FLAT,Decoy SET Pyjamas Women's,Decoy,Apparel & Accessories > Clothing > Sleepwear & Loungewear > Pajamas,"05701480710360,05701480710353,05701480710384",NOT_IN_INVENTORY
 Apparel & Accessories,1918,1437,VERY_LOW,FLAT,Joha Merino base layer Blouse L/S Women,Joha,Apparel & Accessories > Clothing > Shirts & Tops,"05715346352946,05715346352953,05715346252659",NOT_IN_INVENTORY
 Apparel & Accessories,1920,1218,VERY_LOW,FLAT,adidas F.C. Copenhagen 25/26 Away Jersey,adidas,Apparel & Accessories > Clothing > Shirts & Tops,,NOT_IN_INVENTORY
 Apparel & Accessories,1922,1766,VERY_LOW,FLAT,Nike Men's Air Max 95 Big Bubble,Nike,Apparel & Accessories > Shoes,"00198486271585,00198967895743,00198967894135",NOT_IN_INVENTORY
@@ -1179,7 +1179,6 @@ Apparel & Accessories,2120,5635,VERY_LOW,FLAT,Puma Men's Shuffle,PUMA,Apparel & 
 Apparel & Accessories,2121,1169,VERY_LOW,FLAT,Haglöfs Women's Long Down Ii Parka,Haglöfs,Apparel & Accessories > Clothing > Outerwear > Coats & Jackets,"07318841945828,07318841945880,07318841945781",NOT_IN_INVENTORY
 Apparel & Accessories,2123,6054,VERY_LOW,FLAT,Vero Moda Sweater 'VMGarland' female Black motif print,Vero Moda,Apparel & Accessories > Clothing > Shirts & Tops,,NOT_IN_INVENTORY
 Apparel & Accessories,2125,2437,VERY_LOW,FLAT,Rosemunde Top female brown plain colored size M,Rosemunde,Apparel & Accessories > Clothing > Shirts & Tops,"05704171834109,05715708326059,05715708363948",NOT_IN_INVENTORY
-Apparel & Accessories,2127,2320,VERY_LOW,FLAT,208700 Lamb Wool Trend,RHANDERS,Apparel & Accessories > Clothing Accessories > Gloves & Mittens,"05740004906292,05740004900764,00066200001155",IN_STOCK
 Apparel & Accessories,2128,2821,VERY_LOW,FLAT,Whistler Cassa Winter boots Women's,Whistler,Apparel & Accessories > Shoes,"05715738337339,05715738337308,05715738337360",NOT_IN_INVENTORY
 Apparel & Accessories,2130,1821,VERY_LOW,FLAT,Women Vero Moda Vmanne Manteaux,Vero Moda,Apparel & Accessories > Clothing > Outerwear > Coats & Jackets,"05715727530635,05715727530697,05715678669675",NOT_IN_INVENTORY
 Apparel & Accessories,2133,3170,VERY_LOW,FLAT,Nike Kids' Mercurial Vapor 16 Academy,Nike,Apparel & Accessories > Shoes,"00198726537846,00198726610853,00198482658908",NOT_IN_INVENTORY
@@ -1217,7 +1216,7 @@ Apparel & Accessories,2197,4602,VERY_LOW,FLAT,Men adidas Squadra 25 Presentation
 Apparel & Accessories,2198,2257,VERY_LOW,FLAT,UGG Men's Classic Slip-On,UGG,Apparel & Accessories > Shoes,"00195719311032,00195719311070,00195719311025",IN_STOCK
 Apparel & Accessories,2199,3824,VERY_LOW,FLAT,Women's Nike Vomero Premium,Nike,Apparel & Accessories > Shoes,"00198729845313,00198959769052,00198959774315",IN_STOCK
 Apparel & Accessories,2200,8285,VERY_LOW,FLAT,Nike Dri-FIT Academy II Men's Jersey,Nike,Apparel & Accessories > Clothing > Shirts & Tops,"00198726221882,00198726181711,00198726181186",NOT_IN_INVENTORY
-Apparel & Accessories,2201,3712,VERY_LOW,FLAT,ASICS Men's Gel-Cumulus 28,ASICS,Apparel & Accessories > Shoes,"04571633470363,04571633783791,04571633470387",OUT_OF_STOCK
+Apparel & Accessories,2201,3712,VERY_LOW,FLAT,ASICS Men's Gel-Cumulus 28,ASICS,Apparel & Accessories > Shoes,"04571633470363,04571633783791,04571633470387",NOT_IN_INVENTORY
 Apparel & Accessories,2203,1836,VERY_LOW,FLAT,Tommy Hilfiger Mens Denton Belt,Tommy Hilfiger,Apparel & Accessories > Clothing Accessories > Belts,"08721441355451,08718772987284,08718772987062",NOT_IN_INVENTORY
 Apparel & Accessories,2204,2337,VERY_LOW,FLAT,Whistler Men's Yura Elastic Belt Black W253848-1001,Whistler,Apparel & Accessories > Clothing Accessories > Belts,05715738449957,NOT_IN_INVENTORY
 Apparel & Accessories,2207,2201,VERY_LOW,FLAT,Sofie Schnoor Brown Bebettsy Teddy Boot Baby,Sofie Schnoor,Apparel & Accessories > Shoes,"05715795438048,05715795438055,05715795438000",IN_STOCK
@@ -1244,7 +1243,7 @@ Apparel & Accessories,2240,2266,VERY_LOW,FLAT,børn McKinley Rotus Skiundertøj,
 Apparel & Accessories,2241,1336,VERY_LOW,FLAT,Torrentshell 3L Jacket Patagonia Men's,Patagonia,Apparel & Accessories > Clothing > Outerwear > Coats & Jackets,"00195699586864,00195699586895,00195699586826",NOT_IN_INVENTORY
 Apparel & Accessories,2242,2971,VERY_LOW,FLAT,adidas Real Madrid 26/27 Youth Third Jersey Kids,adidas,Apparel & Accessories > Clothing > Shirts & Tops,"04069989213463,04069989213456,04069989213432",NOT_IN_INVENTORY
 Apparel & Accessories,2243,9168,VERY_LOW,FLAT,Nike Kids Force 1 Low EasyOn,Nike,Apparel & Accessories > Shoes,"00198486091343,00198486095419,00198486094474",NOT_IN_INVENTORY
-Apparel & Accessories,2244,5734,VERY_LOW,FLAT,Woman PIECES wide leg pants,PIECES,Apparel & Accessories > Clothing > Pants,"05715515952618,05715510577779,05715678934773",IN_STOCK
+Apparel & Accessories,2244,5734,VERY_LOW,FLAT,Woman PIECES wide leg pants,PIECES,Apparel & Accessories > Clothing > Pants,"05715515952618,05715510577779,05715678934773",NOT_IN_INVENTORY
 Apparel & Accessories,2245,2487,VERY_LOW,FLAT,HALO Essential T-Shirt,Microsoft,Apparel & Accessories > Clothing > Shirts & Tops,"05715598285870,05715598285887,05715598285771",IN_STOCK
 Apparel & Accessories,2248,2052,VERY_LOW,FLAT,The North Face Men's Evolution Simple Dome,The North Face,Apparel & Accessories > Clothing > Pants,"00198269102174,00198269102686,00198269102617",NOT_IN_INVENTORY
 Apparel & Accessories,2250,1601,VERY_LOW,FLAT,"McKINLEY Winterstiefel ""DA.-APRÈS-STIEFEL REGINA II AQB W"" Winterschuhe",McKINLEY,Apparel & Accessories > Shoes,"07613709883008,07613709883183,07613709883039",IN_STOCK
@@ -1264,7 +1263,6 @@ Apparel & Accessories,2279,1323,VERY_LOW,FLAT,adidas Performance FC Copenhagen 2
 Apparel & Accessories,2280,2891,VERY_LOW,FLAT,Playboy Dallas Penny Loafer Polished Leather,Playboy,Apparel & Accessories > Shoes,"05710821241166,05710821241159,05710821241128",IN_STOCK
 Apparel & Accessories,2281,1246,VERY_LOW,FLAT,JBS T-shirt wool T-shirts,JBS,Apparel & Accessories > Clothing > Shirts & Tops,"05701586783589,05701586159797,05701586159803",IN_STOCK
 Apparel & Accessories,2282,4477,VERY_LOW,FLAT,Men Wood Wood Maison Trousers,Wood Wood,Apparel & Accessories > Clothing > Pants,"05715751943845,05715751943784,05715751943807",IN_STOCK
-Apparel & Accessories,2284,2262,VERY_LOW,FLAT,Herrehandske I Lammeskind Med Fleecefor - Sort - Black - Str. 10,RHANDERS,Apparel & Accessories > Clothing Accessories > Gloves & Mittens,,NOT_IN_INVENTORY
 Apparel & Accessories,2285,0,VERY_LOW,RELATIVE_DEMAND_CHANGE_TYPE_ENUM_UNSPECIFIED,Nike Kobe Mercurial Vapor 17 Elite Mambacurial FG Soccer Cleats,Nike,Apparel & Accessories > Shoes,"00198967969475,00198967967679,00198967970372",NOT_IN_INVENTORY
 Apparel & Accessories,2288,958,VERY_LOW,SINKER,Name It Ada Kpop girl Nreg Sweatshirt,NAME IT,Apparel & Accessories > Clothing > Shirts & Tops,"05715948588767,05715948588798,05715948588712",IN_STOCK
 Apparel & Accessories,2289,3757,VERY_LOW,FLAT,adidas Kids F50 Hyperfast Elite Laceless FG Soccer Cleats,adidas,Apparel & Accessories > Shoes,"04068818075326,04068817451275,04068818079010",NOT_IN_INVENTORY
@@ -1751,7 +1749,7 @@ Apparel & Accessories,3148,3630,VERY_LOW,FLAT,Keen Kids' Jasper Zionic,KEEN,Appa
 Apparel & Accessories,3149,3325,VERY_LOW,FLAT,Rosemunde Vintage lace Cardigan,Rosemunde,Apparel & Accessories > Clothing > Shirts & Tops,"05704171014198,05704171848953,05704171808384",IN_STOCK
 Apparel & Accessories,3150,4168,VERY_LOW,FLAT,Neo Noir Baggy & Loose Jeans,Neo Noir,Apparel & Accessories > Clothing > Pants,"05715641598834,05715641598810,05715641598841",IN_STOCK
 Apparel & Accessories,3154,910,VERY_LOW,SINKER,Kids Wheat Ankle Boots Daxi Wool Tex,Wheat,Apparel & Accessories > Shoes,"05715596925235,05715596925266,05715596925204",NOT_IN_INVENTORY
-Apparel & Accessories,3158,3289,VERY_LOW,FLAT,Konges Sløjd Magot Dress,Konges Sløjd,Apparel & Accessories > Clothing > Dresses,"05715681373002,05715681373019,05715681341629",OUT_OF_STOCK
+Apparel & Accessories,3158,3289,VERY_LOW,FLAT,Konges Sløjd Magot Dress,Konges Sløjd,Apparel & Accessories > Clothing > Dresses,"05715681373002,05715681373019,05715681341629",NOT_IN_INVENTORY
 Apparel & Accessories,3159,2291,VERY_LOW,FLAT,HUNTER Women's Original Short Boots,Hunter,Apparel & Accessories > Shoes,"05013441352725,05013441352695,05013441367705",NOT_IN_INVENTORY
 Apparel & Accessories,3160,3426,VERY_LOW,FLAT,Asics Gel-1130,ASICS,Apparel & Accessories > Shoes,"04573690325020,04571633826191,04571633828874",IN_STOCK
 Apparel & Accessories,3163,4840,VERY_LOW,FLAT,Nike Boys Club Fleece Jogger Set,Nike,Apparel & Accessories > Clothing > Baby & Toddler Clothing > Baby & Toddler Outfits,"00199016709851,00199016709943,00198466645603",NOT_IN_INVENTORY
@@ -1778,7 +1776,7 @@ Apparel & Accessories,3204,2259,VERY_LOW,FLAT,Woodbird Joseph Tech Jacket,Woodbi
 Apparel & Accessories,3205,12712,VERY_LOW,FLAT,Nike Sportswear Nike Performance PARK 26 Hoody Fussball Teamsport Textil Sweatshirts Hoodie Men's,Nike,Apparel & Accessories > Clothing > Shirts & Tops,"00198726209682,00198726246526,00198726077786",IN_STOCK
 Apparel & Accessories,3207,1676,VERY_LOW,FLAT,Buff Lightweight Merino Wool Hat,Buff,Apparel & Accessories > Clothing Accessories > Hats,"08428927214980,08428927553898,08428927540928",IN_STOCK
 Apparel & Accessories,3209,2799,VERY_LOW,FLAT,Men's Timberland Heritage Lace Up Shoes,Timberland,Apparel & Accessories > Shoes,"00198268104476,00198268104742,00198268105015",NOT_IN_INVENTORY
-Apparel & Accessories,3210,2135,VERY_LOW,FLAT,adidas ADI365 Iconic Men's///Running Long Sleeve T-Shirt,adidas,Apparel & Accessories > Clothing > Shirts & Tops,"04068822683371,04068822683388,04068822683340",OUT_OF_STOCK
+Apparel & Accessories,3210,2135,VERY_LOW,FLAT,adidas ADI365 Iconic Men's///Running Long Sleeve T-Shirt,adidas,Apparel & Accessories > Clothing > Shirts & Tops,"04068822683371,04068822683388,04068822683340",NOT_IN_INVENTORY
 Apparel & Accessories,3212,1922,VERY_LOW,FLAT,Junior adidas Youth F50 Hyperfast Club Indoor,adidas,Apparel & Accessories > Shoes,"04068817501826,04068817505572,04068817501833",NOT_IN_INVENTORY
 Apparel & Accessories,3214,2406,VERY_LOW,FLAT,Kids' Puma Manchester City 26/27 Youth Home Jersey,PUMA,Apparel & Accessories > Clothing > Shirts & Tops,"04070033557716,04070033557761,04070033557754",NOT_IN_INVENTORY
 Apparel & Accessories,3215,3945,VERY_LOW,FLAT,ASICS Kids GEL-1130,ASICS,Apparel & Accessories > Shoes,"04570158728676,04570158728621,04570158728614",IN_STOCK
@@ -1825,7 +1823,6 @@ Apparel & Accessories,3298,8148,VERY_LOW,FLAT,Pieces Knitted Jumper Women's Pcja
 Apparel & Accessories,3299,3196,VERY_LOW,FLAT,New Balance Women's 1080v15,New Balance,Apparel & Accessories > Shoes,"00198688713210,00198688762829,00198689588053",NOT_IN_INVENTORY
 Apparel & Accessories,3300,2919,VERY_LOW,FLAT,Fransa Blazer 'Zablazer female,Fransa,Apparel & Accessories > Clothing > Outerwear > Coats & Jackets,"05713349015332,05713349015363,05713349015578",IN_STOCK
 Apparel & Accessories,3301,4369,VERY_LOW,FLAT,Womens Triumph Amourette Jacquard,Triumph,Apparel & Accessories > Clothing > Sleepwear & Loungewear > Pajamas,"07613124678289,07613113774671,07613124678265",IN_STOCK
-Apparel & Accessories,3303,3392,VERY_LOW,FLAT,Damehandske I Lammeskind Med Rulamsfor,RHANDERS,Apparel & Accessories > Clothing Accessories > Gloves & Mittens,"05740004919414,05740004919391,05740004919421",NOT_IN_INVENTORY
 Apparel & Accessories,3305,1140,VERY_LOW,FLAT,Levi's 501 Relaxed Men's Jeans,Levi’s,Apparel & Accessories > Clothing > Pants,"05401187747569,05401187732381,05401187811192",NOT_IN_INVENTORY
 Apparel & Accessories,3306,2359,VERY_LOW,FLAT,Soaked in Luxury Slrubie Akeleje coat Women's Classic coat,Soaked in Luxury,Apparel & Accessories > Clothing > Outerwear > Coats & Jackets,"05715751835300,05715751835263,05715751835270",NOT_IN_INVENTORY
 Apparel & Accessories,3308,2825,VERY_LOW,FLAT,Salomon X Ultra 5 GTX Men's,Salomon,Apparel & Accessories > Shoes,"00195751946728,00195751946797,00195751946773",NOT_IN_INVENTORY
@@ -2386,7 +2383,7 @@ Apparel & Accessories,4359,3830,VERY_LOW,FLAT,Parka Didriksons Marta-Lisa Womens
 Apparel & Accessories,4360,2807,VERY_LOW,FLAT,Craft Baselayer Set 2 Women,Craft,Apparel & Accessories > Clothing > Outfit Sets,"07318574451368,07318574451375,07318574401837",NOT_IN_INVENTORY
 Apparel & Accessories,4364,1608,VERY_LOW,FLAT,Samsøe Samsøe Falcon Coat 11104,Samsøe & Samsøe,Apparel & Accessories > Clothing > Outerwear > Coats & Jackets,"05711452907971,05711452907988,05711452907957",IN_STOCK
 Apparel & Accessories,4365,4231,VERY_LOW,FLAT,RE-LIITE LONG PANTS WOMEN,Liiteguard,Apparel & Accessories > Clothing > Pants,"05714776004920,05714776004944,05714776006733",IN_STOCK
-Apparel & Accessories,4368,3531,VERY_LOW,FLAT,Craft Men's Active Extreme X,Craft,Apparel & Accessories > Clothing > Shirts & Tops,"07318573418188,07318573346139,07318573418171",NOT_IN_INVENTORY
+Apparel & Accessories,4368,3531,VERY_LOW,FLAT,Craft Men's Active Extreme X,Craft,Apparel & Accessories > Clothing > Shirts & Tops,"07318573418188,07318573346139,07318573418171",IN_STOCK
 Apparel & Accessories,4369,3071,VERY_LOW,FLAT,Women Only Jeans 'ONLGianna' female,ONLY,Apparel & Accessories > Clothing > Pants,"05715732235464,05715824364720,05715733894516",IN_STOCK
 Apparel & Accessories,4371,6320,VERY_LOW,FLAT,Eton Men's Contemporary Fit Signature Twill Shirt,Eton,Apparel & Accessories > Clothing > Shirts & Tops,"07313583784551,07313583784520,07313583784254",IN_STOCK
 Apparel & Accessories,4374,10670,VERY_LOW,FLAT,RAY BAN CLUBMASTER SUNGLASSES,Ray-Ban,Apparel & Accessories > Clothing Accessories > Sunglasses,"00805289304449,00805289304456,00805289653660",IN_STOCK
@@ -2420,7 +2417,7 @@ Apparel & Accessories,4436,1192,VERY_LOW,FLAT,Kintobe HAZE Crossbody Bag,kintobe
 Apparel & Accessories,4437,1775,VERY_LOW,FLAT,Polo Ralph Lauren Boys The Iconic Rugby Shirt,Ralph Lauren,Apparel & Accessories > Clothing > Shirts & Tops,"03616856400900,03616856544147,03616856538566",NOT_IN_INVENTORY
 Apparel & Accessories,4438,3207,VERY_LOW,FLAT,Object mini Skirt Women,Object,Apparel & Accessories > Clothing > Skirts,"05715357891786,05715801133462,05715801133479",IN_STOCK
 Apparel & Accessories,4440,6793,VERY_LOW,FLAT,Womens Rosemunde Laica 1440,Rosemunde,Apparel & Accessories > Clothing > Shirts & Tops,"05714660739785,05715708358494,05715708358432",IN_STOCK
-Apparel & Accessories,4443,3910,VERY_LOW,FLAT,adidas Men's Workout Essentials Base Woven Shorts,adidas,Apparel & Accessories > Clothing > Shorts,"04068821506084,04068821477032,04068821505940",OUT_OF_STOCK
+Apparel & Accessories,4443,3910,VERY_LOW,FLAT,adidas Men's Workout Essentials Base Woven Shorts,adidas,Apparel & Accessories > Clothing > Shorts,"04068821506084,04068821477032,04068821505940",NOT_IN_INVENTORY
 Apparel & Accessories,4444,2622,VERY_LOW,FLAT,Polo Ralph Lauren Men's Cable-Knit Cotton Sweater,Ralph Lauren,Apparel & Accessories > Clothing > Shirts & Tops,"03616414064759,03616414064728,03616855246417",IN_STOCK
 Apparel & Accessories,4447,7978,VERY_LOW,FLAT,Pieces Ballroom Dress Women,PIECES,Apparel & Accessories > Clothing > Dresses,"05711883199112,05711883199129,05711883199105",NOT_IN_INVENTORY
 Apparel & Accessories,4448,5460,VERY_LOW,FLAT,Jbs Socks male,JBS,Apparel & Accessories > Clothing > Underwear & Socks > Socks,"05709405877266,05709405877273,05709405877235",IN_STOCK
@@ -2797,7 +2794,7 @@ Apparel & Accessories,5186,5937,VERY_LOW,FLAT,Mads Nørgaard Lambo ANJU HAT Unis
 Apparel & Accessories,5187,7137,VERY_LOW,FLAT,Womens Speedo Endurance+ Legsuit,Speedo,Apparel & Accessories > Clothing > Swimwear,"05053744715636,05053744715629,05053744715643",IN_STOCK
 Apparel & Accessories,5189,8710,VERY_LOW,FLAT,Vans Authentic,Vans,Apparel & Accessories > Shoes,"00700053289147,00700053288577,00198268758549",NOT_IN_INVENTORY
 Apparel & Accessories,5191,4073,VERY_LOW,FLAT,Shoedesign Copenhagen Monti Boots Women's,COPENHAGEN STUDIOS,Apparel & Accessories > Shoes,"05740009524873,05740009517783,05740009524866",IN_STOCK
-Apparel & Accessories,5193,4569,VERY_LOW,FLAT,Studio Feder Mia Bathrobe,Studio Feder,Apparel & Accessories > Clothing > Sleepwear & Loungewear > Robes,"05714439033151,05714439037722,05714439033168",IN_STOCK
+Apparel & Accessories,5193,4569,VERY_LOW,FLAT,Studio Feder Mia Bathrobe,Studio Feder,Apparel & Accessories > Clothing > Sleepwear & Loungewear > Robes,"05714439033151,05714439037722,05714439033168",NOT_IN_INVENTORY
 Apparel & Accessories,5195,3312,VERY_LOW,FLAT,Birkenstock Women's Buckley,Birkenstock,Apparel & Accessories > Shoes,"04061416496234,04061416496197,04052001953287",IN_STOCK
 Apparel & Accessories,5201,2996,VERY_LOW,FLAT,Helly Hansen Men's Seven J Jacket,Helly Hansen,Apparel & Accessories > Clothing > Outerwear > Coats & Jackets,"07040053219939,07040053219779,07040053219854",NOT_IN_INVENTORY
 Apparel & Accessories,5202,12733,VERY_LOW,FLAT,New Balance Men's Sport Essentials Cotton T Shirt,New Balance,Apparel & Accessories > Clothing > Shirts & Tops,"00196941810614,00199062226814,00196941810553",NOT_IN_INVENTORY
@@ -2934,7 +2931,7 @@ Apparel & Accessories,5447,4116,VERY_LOW,FLAT,Jack & Jones Alex Original loose f
 Apparel & Accessories,5448,6984,VERY_LOW,FLAT,Under Armour Men's Vanish 2.0 Woven 2-in-1 Shorts,Under Armour,Apparel & Accessories > Clothing > Shorts,"00198634775422,00198634775729,00198634775712",NOT_IN_INVENTORY
 Apparel & Accessories,5451,1629,VERY_LOW,FLAT,Name It Knit Cardigan 'Nkfrifey' girl,NAME IT,Apparel & Accessories > Clothing > Shirts & Tops,"05715827044322,05715827044308,05715827044278",NOT_IN_INVENTORY
 Apparel & Accessories,5453,7366,VERY_LOW,FLAT,Womens Calvin Klein 3 Pack Thong,Calvin Klein,Apparel & Accessories > Clothing > Underwear & Socks > Underwear,"08718935800818,08719852260921,08718935800849",NOT_IN_INVENTORY
-Apparel & Accessories,5455,3789,VERY_LOW,FLAT,Pull Col Rond Bareen Unisex Logo Oversized Grey,Bareen,Apparel & Accessories > Clothing > Shirts & Tops,"05740027844625,05740027844571,05740027844595",IN_STOCK
+Apparel & Accessories,5455,3789,VERY_LOW,FLAT,Pull Col Rond Bareen Unisex Logo Oversized Grey,Bareen,Apparel & Accessories > Clothing > Shirts & Tops,"05740027844625,05740027844571,05740027844595",OUT_OF_STOCK
 Apparel & Accessories,5456,4559,VERY_LOW,FLAT,Hummel HML MOVE TEX JR Trainers for kids,Hummel,Apparel & Accessories > Shoes,"05715993107999,05715993108040,05715993108033",NOT_IN_INVENTORY
 Apparel & Accessories,5459,5439,VERY_LOW,FLAT,Kari Traa Women's Rose Half Zip Top,Kari Traa,Apparel & Accessories > Clothing > Shirts & Tops,"07048653291102,07048652583932,07048653291171",IN_STOCK
 Apparel & Accessories,5461,2313,VERY_LOW,FLAT,Hestra Jeanne,Hestra,Apparel & Accessories > Clothing Accessories > Gloves & Mittens,"07332904062680,07332904062529,07332904162427",IN_STOCK
@@ -3004,7 +3001,7 @@ Apparel & Accessories,5598,0,VERY_LOW,RELATIVE_DEMAND_CHANGE_TYPE_ENUM_UNSPECIFI
 Apparel & Accessories,5600,5887,VERY_LOW,FLAT,Tamaris Booties female size 37 Black,Tamaris,Apparel & Accessories > Shoes,"04064199726376,04064199726383,04064202560461",NOT_IN_INVENTORY
 Apparel & Accessories,5602,5850,VERY_LOW,FLAT,Woman Vero Moda Aware double ended zip up Cardigan,Vero Moda,Apparel & Accessories > Clothing > Shirts & Tops,"05715723168740,05715603819526,05715428865418",IN_STOCK
 Apparel & Accessories,5604,6684,VERY_LOW,FLAT,Man hummel Logo Set,Hummel,Apparel & Accessories > Clothing > Outfit Sets,"05715454869091,05715454868971,05715454869152",NOT_IN_INVENTORY
-Apparel & Accessories,5606,9309,VERY_LOW,FLAT,Neo Noir Renata fluffy knit skirt brown melange,Neo Noir,Apparel & Accessories > Clothing > Skirts,"05715641506501,05715641506495,05715641506532",IN_STOCK
+Apparel & Accessories,5606,9309,VERY_LOW,FLAT,Neo Noir Renata fluffy knit skirt brown melange,Neo Noir,Apparel & Accessories > Clothing > Skirts,"05715641506501,05715641506495,05715641506532",OUT_OF_STOCK
 Apparel & Accessories,5611,1129,VERY_LOW,FLAT,Gobabygo Grey/Green/Brown/Sand Combo Box Wool,GoBabyGo,Apparel & Accessories > Clothing > Underwear & Socks > Socks,05712644815685,IN_STOCK
 Apparel & Accessories,5615,10948,VERY_LOW,FLAT,MP Denmark Woman Wool/Silk Knee Socks,MP Denmark,Apparel & Accessories > Clothing > Underwear & Socks > Socks,"05712644871063,05712644965526,05712644965519",IN_STOCK
 Apparel & Accessories,5618,0,VERY_LOW,RELATIVE_DEMAND_CHANGE_TYPE_ENUM_UNSPECIFIED,Women's Bangle Up Plain and gold bracelet I Lily bracelet,Bangle Up,Apparel & Accessories > Jewelry > Bracelets,"03700972526733,03700972523671,03700972523657",IN_STOCK
@@ -3132,7 +3129,7 @@ Apparel & Accessories,5863,9723,VERY_LOW,FLAT,Bareen Active Pants,Bareen,Apparel
 Apparel & Accessories,5864,4294,VERY_LOW,FLAT,Kids Hummel Top Star Fg Football Boots,Hummel,Apparel & Accessories > Shoes,"05715819455921,05715819085807,05715819455655",IN_STOCK
 Apparel & Accessories,5865,3997,VERY_LOW,FLAT,Mens Tommy Hilfiger Denton Slim Straight Fit Jeans,Tommy Hilfiger,Apparel & Accessories > Clothing > Pants,"08721386145520,08721441058130,08721441060942",OUT_OF_STOCK
 Apparel & Accessories,5866,5304,VERY_LOW,FLAT,Asics Kids GEL-NYC GS,ASICS,Apparel & Accessories > Shoes,"04570158909945,04571633816024,04570158910224",IN_STOCK
-Apparel & Accessories,5867,4351,VERY_LOW,FLAT,Gray Matinique sweater,Matinique,Apparel & Accessories > Clothing > Shirts & Tops,"05715751552122,05715374219327,05715374219372",IN_STOCK
+Apparel & Accessories,5867,4351,VERY_LOW,FLAT,Gray Matinique sweater,Matinique,Apparel & Accessories > Clothing > Shirts & Tops,"05715751552122,05715374219327,05715374219372",NOT_IN_INVENTORY
 Apparel & Accessories,5868,4066,VERY_LOW,FLAT,Arena Women's Solid Swim Pro Swimsuit,arena,Apparel & Accessories > Clothing > Swimwear,"03468336648353,03468336648223,03468337617327",NOT_IN_INVENTORY
 Apparel & Accessories,5869,5714,VERY_LOW,FLAT,Neo Noir Women Brigitte Skirt With Lace,Neo Noir,Apparel & Accessories > Clothing > Skirts,"05715641610741,05715641610758,05715641610772",IN_STOCK
 Apparel & Accessories,5872,4545,VERY_LOW,FLAT,2026-27 FC Copenhagen Home Shirt,adidas,Apparel & Accessories > Clothing > Shirts & Tops,"04069993130527,04069993130534,04069993130541",NOT_IN_INVENTORY
@@ -3184,7 +3181,7 @@ Apparel & Accessories,5968,9313,VERY_LOW,FLAT,Nike Kids' Jr. Mercurial Vapor 17 
 Apparel & Accessories,5970,5646,VERY_LOW,FLAT,Mens Tommy Hilfiger Court Core trainers,Tommy Hilfiger,Apparel & Accessories > Shoes,"08721289258648,08721289258556,08721289258570",OUT_OF_STOCK
 Apparel & Accessories,5972,16934,VERY_LOW,FLAT,New Balance Mens 1906A,New Balance,Apparel & Accessories > Shoes,"00199062852877,00197967645518,00199062842656",NOT_IN_INVENTORY
 Apparel & Accessories,5973,11613,VERY_LOW,FLAT,Clarida Bedazz Pin-stripe shirt Anthracite,Neo Noir,Apparel & Accessories > Clothing > Shirts & Tops,"05715641629996,05715641630008,05715641629989",IN_STOCK
-Apparel & Accessories,5974,6353,VERY_LOW,FLAT,Barbour Women's Banbury Wellington Boots,Barbour,Apparel & Accessories > Shoes,"00192569962698,00192569963039,00192569962858",IN_STOCK
+Apparel & Accessories,5974,6353,VERY_LOW,FLAT,Barbour Women's Banbury Wellington Boots,Barbour,Apparel & Accessories > Shoes,"00192569962698,00192569963039,00192569962858",NOT_IN_INVENTORY
 Apparel & Accessories,5975,9780,VERY_LOW,FLAT,Fjallraven Totepack No 1,Fjällräven,"Apparel & Accessories > Handbags, Wallets & Cases > Handbags","07392158901944,07392158901937,07392158901951",NOT_IN_INVENTORY
 Apparel & Accessories,5976,6604,VERY_LOW,FLAT,Nike Bella 7 Women's Training Shoes,Nike,Apparel & Accessories > Shoes,"00197602661316,00198959420694,00197602667547",IN_STOCK
 Apparel & Accessories,5981,7764,VERY_LOW,FLAT,Nike Men's Tiempo Reactgato Indoor Soccer Shoes,Nike,Apparel & Accessories > Shoes,"00198726539772,00198958746917,00198726534944",NOT_IN_INVENTORY
@@ -3398,7 +3395,7 @@ Apparel & Accessories,6387,6282,VERY_LOW,FLAT,Love & Divine Love1604-4 Skjorte,l
 Apparel & Accessories,6388,4565,VERY_LOW,FLAT,Women's Haglöfs Buteo Mid Jacket,Haglöfs,Apparel & Accessories > Clothing > Outerwear > Coats & Jackets,"07318841422329,07318841656137,07318841656120",NOT_IN_INVENTORY
 Apparel & Accessories,6389,5218,VERY_LOW,FLAT,ONLY Sweater Women 'ONLZAGGIE' female,ONLY,Apparel & Accessories > Clothing > Shirts & Tops,"05715871718897,05715871594002,05715871593999",NOT_IN_INVENTORY
 Apparel & Accessories,6391,4232,VERY_LOW,FLAT,VILA HIGH Waisted Trousers Women's Vifaith Sequin Trousers,VILA,Apparel & Accessories > Clothing > Pants,"05715800974424,05715801557985,05715800974400",NOT_IN_INVENTORY
-Apparel & Accessories,6393,4165,VERY_LOW,FLAT,Lollys Laundry Blouse 'Lilou' female White plain colored,Lollys Laundry,Apparel & Accessories > Clothing > Shirts & Tops,"05712793523295,05712793523288,05712793523301",IN_STOCK
+Apparel & Accessories,6393,4165,VERY_LOW,FLAT,Lollys Laundry Blouse 'Lilou' female White plain colored,Lollys Laundry,Apparel & Accessories > Clothing > Shirts & Tops,"05712793523295,05712793523288,05712793523301",NOT_IN_INVENTORY
 Apparel & Accessories,6396,10205,VERY_LOW,FLAT,Puma Accelerate NITRO SQD 5 GAME ON Hallenschuhe Training shoe ivory glowpoppy glowneon citrus Women's,PUMA,Apparel & Accessories > Shoes,"04070036035297,04070036035280,04070036035358",NOT_IN_INVENTORY
 Apparel & Accessories,6397,7649,VERY_LOW,FLAT,adidas Terrex Ax4r Kids Hiking Shoes,adidas,Apparel & Accessories > Shoes,"04067888895537,04067892976833,04067892976666",NOT_IN_INVENTORY
 Apparel & Accessories,6398,0,VERY_LOW,RELATIVE_DEMAND_CHANGE_TYPE_ENUM_UNSPECIFIED,Nike Tech Women's Lightweight Running Gloves,Nike,Apparel & Accessories > Clothing Accessories > Gloves & Mittens,"00191885890913,00191885890890,00191885890906",NOT_IN_INVENTORY
@@ -3590,7 +3587,7 @@ Apparel & Accessories,6758,15110,VERY_LOW,FLAT,Salomon Examotion GTX Men's,Salom
 Apparel & Accessories,6759,6400,VERY_LOW,FLAT,MOS MOSH MMOllie Terma Jacket in Phantom,Mos Mosh,Apparel & Accessories > Clothing > Outerwear > Coats & Jackets,05715591210305,NOT_IN_INVENTORY
 Apparel & Accessories,6761,9606,VERY_LOW,FLAT,Fjallraven Ovik Long-Sleeve Travel Shirt Men's,Fjällräven,Apparel & Accessories > Clothing > Shirts & Tops,"07323450752613,07323450986155,07323450752590",NOT_IN_INVENTORY
 Apparel & Accessories,6762,7626,VERY_LOW,FLAT,Women's Ichi Pants 'IHKate' female,Ichi,Apparel & Accessories > Clothing > Pants,"05715750115137,05715750115120,05715753926204",NOT_IN_INVENTORY
-Apparel & Accessories,6764,5386,VERY_LOW,FLAT,Sebago Men's Portland Shoes,Sebago,Apparel & Accessories > Shoes,"08002390963707,08056072395447,08051129441122",IN_STOCK
+Apparel & Accessories,6764,5386,VERY_LOW,FLAT,Sebago Men's Portland Shoes,Sebago,Apparel & Accessories > Shoes,"08002390963707,08056072395447,08051129441122",OUT_OF_STOCK
 Apparel & Accessories,6766,11826,VERY_LOW,FLAT,NA-KD Tailored Plunge Longline Corset,NA-KD,Apparel & Accessories > Clothing > Shirts & Tops,"07325949613375,07325949613368,07325949613382",NOT_IN_INVENTORY
 Apparel & Accessories,6767,4996,VERY_LOW,FLAT,Boy Tommy Hilfiger Kb0kb09753 Sweater,Tommy Hilfiger,Apparel & Accessories > Clothing > Shirts & Tops,"08721441421286,08721441496888,08721441413861",IN_STOCK
 Apparel & Accessories,6768,2881,VERY_LOW,FLAT,Falke SK2 Women Socks,Falke,Apparel & Accessories > Clothing > Underwear & Socks > Socks,"04004757603183,04004757603190,04004757603077",IN_STOCK
@@ -3626,7 +3623,7 @@ Apparel & Accessories,6826,11109,VERY_LOW,FLAT,Children's Konges Sløjd Yvonne B
 Apparel & Accessories,6829,4045,VERY_LOW,FLAT,Bareen Women's Active Stretch Tee,Bareen,Apparel & Accessories > Clothing > Shirts & Tops,"05716066012592,05716066012622,05716066012615",NOT_IN_INVENTORY
 Apparel & Accessories,6831,3956,VERY_LOW,FLAT,Soft Rebels Srfenja Rose Wine O-neck T-shirt,Soft Rebels,Apparel & Accessories > Clothing > Shirts & Tops,"05712952817807,05712952965126,05712952987432",IN_STOCK
 Apparel & Accessories,6832,0,VERY_LOW,RELATIVE_DEMAND_CHANGE_TYPE_ENUM_UNSPECIFIED,Lindbergh Shirt Men's,Lindbergh,Apparel & Accessories > Clothing > Shirts & Tops,"05715891570116,05715891570017,05715891570109",IN_STOCK
-Apparel & Accessories,6833,6583,VERY_LOW,FLAT,Rains Tote Bag,RAINS,"Apparel & Accessories > Handbags, Wallets & Cases > Handbags","05711747557874,05711747578077,05711747557881",IN_STOCK
+Apparel & Accessories,6833,6583,VERY_LOW,FLAT,Rains Tote Bag,RAINS,"Apparel & Accessories > Handbags, Wallets & Cases > Handbags","05711747557874,05711747578077,05711747557881",NOT_IN_INVENTORY
 Apparel & Accessories,6834,11088,VERY_LOW,FLAT,Under Armour Mens Challenger Tracksuit,Under Armour,Apparel & Accessories > Clothing > Outfit Sets,"00198632874608,00198632874523,00198632876855",NOT_IN_INVENTORY
 Apparel & Accessories,6835,6130,VERY_LOW,FLAT,Bareen Oversized Long Sleeve Women,Bareen,Apparel & Accessories > Clothing > Shirts & Tops,,NOT_IN_INVENTORY
 Apparel & Accessories,6838,10752,VERY_LOW,FLAT,adidas Adistar Control 5,adidas,Apparel & Accessories > Shoes,"04068814333307,04068814348523,04068814333390",NOT_IN_INVENTORY
@@ -3850,7 +3847,7 @@ Apparel & Accessories,7266,13113,VERY_LOW,FLAT,Craft Core Endur Shorts Men's,Cra
 Apparel & Accessories,7267,16920,VERY_LOW,FLAT,Kids Bisgaard Dark Brown Pixie,bisgaard,Apparel & Accessories > Shoes,"05715796125046,05715796125015,05715796125107",NOT_IN_INVENTORY
 Apparel & Accessories,7270,10126,VERY_LOW,FLAT,Women Julie Sandlau Prima Ballerina Earrings,Julie Sandlau,Apparel & Accessories > Jewelry > Earrings,"05704465148578,05704465124800,05704465124794",IN_STOCK
 Apparel & Accessories,7272,3841,VERY_LOW,FLAT,Calvin Klein Men's Cotton Stretch,Calvin Klein,Apparel & Accessories > Clothing > Underwear & Socks > Underwear,"08721439088552,08721336307282,08721439088521",IN_STOCK
-Apparel & Accessories,7277,5779,VERY_LOW,FLAT,Girls Konges Sløjd Collette Balaclava,Konges Sløjd,Apparel & Accessories > Clothing Accessories > Balaclavas,"05715681354582,05715681354575,05715681354599",OUT_OF_STOCK
+Apparel & Accessories,7277,5779,VERY_LOW,FLAT,Girls Konges Sløjd Collette Balaclava,Konges Sløjd,Apparel & Accessories > Clothing Accessories > Balaclavas,"05715681354582,05715681354575,05715681354599",NOT_IN_INVENTORY
 Apparel & Accessories,7283,5525,VERY_LOW,FLAT,Nike Mercurial Vapor Elite AG Cleats,Nike,Apparel & Accessories > Shoes,00198729691514,NOT_IN_INVENTORY
 Apparel & Accessories,7284,4957,VERY_LOW,FLAT,Nike Academy Winter Warrior Drill Top Men's,Nike,Apparel & Accessories > Clothing > Shirts & Tops,"00198967507721,00198967502061,00198967506601",IN_STOCK
 Apparel & Accessories,7287,8275,VERY_LOW,FLAT,Konges Sløjd Konges Slojd Kath Jacket,Konges Sløjd,Apparel & Accessories > Clothing > Baby & Toddler Clothing > Baby & Toddler Outerwear,"05715681296974,05715681296998,05715681296981",IN_STOCK
@@ -4038,7 +4035,7 @@ Apparel & Accessories,7620,4666,VERY_LOW,FLAT,ONLY Waistcoat Onlyasmine Waistcoa
 Apparel & Accessories,7622,2513,VERY_LOW,FLAT,Women Alinicc Double Panel Pant,Co`Couture,Apparel & Accessories > Clothing > Pants,"05702097079093,05702097078911,05702097079109",NOT_IN_INVENTORY
 Apparel & Accessories,7624,7015,VERY_LOW,FLAT,PCAda LS O-neck knit azure blue/flame scarlet L / Multicolor,PIECES,Apparel & Accessories > Clothing > Shirts & Tops,"05715946501324,05715946501348,05715914610430",IN_STOCK
 Apparel & Accessories,7626,6798,VERY_LOW,FLAT,Double A by WOOD WOOD WWW.W.cap cap,Wood Wood,Apparel & Accessories > Clothing Accessories > Hats,"05715575657423,05715575927557,05715575657416",IN_STOCK
-Apparel & Accessories,7627,15452,VERY_LOW,FLAT,MCKINLEY Romeo Vinterjakke,McKINLEY,Apparel & Accessories > Clothing > Outerwear > Coats & Jackets,"05712100731122,05712100730606,05712100731177",IN_STOCK
+Apparel & Accessories,7627,15452,VERY_LOW,FLAT,MCKINLEY Romeo Vinterjakke,McKINLEY,Apparel & Accessories > Clothing > Outerwear > Coats & Jackets,"05712100731122,05712100730606,05712100731177",OUT_OF_STOCK
 Apparel & Accessories,7628,7276,VERY_LOW,FLAT,Enamel Soft Pearl Earrings Stack,Enamel Copenhagen,Apparel & Accessories > Jewelry > Earrings,,NOT_IN_INVENTORY
 Apparel & Accessories,7635,9231,VERY_LOW,FLAT,Sneakers BOSS Men,HUGO BOSS,Apparel & Accessories > Shoes,"04063539004716,04063539005102,04063539005119",IN_STOCK
 Apparel & Accessories,7639,14646,VERY_LOW,FLAT,DAY Birger et Mikkelsen Sierra Daily Long sleeved top Women's,DAY Birger Et Mikkelsen,Apparel & Accessories > Clothing > Shirts & Tops,"05715300772988,05715300772964,05715300683147",NOT_IN_INVENTORY
@@ -4110,7 +4107,7 @@ Baby & Toddler,178,127,LOW,FLAT,Bibs Supreme Pacifiers 4 Pack Ivory,BIBS,Baby & 
 Baby & Toddler,179,217,LOW,FLAT,Weleda Calendula Baby Cream,Weleda,Baby & Toddler > Diapering > Diaper Rash Treatments,04001638098311,NOT_IN_INVENTORY
 Baby & Toddler,181,158,LOW,FLAT,Philips Avent Fast Bottle Warmer,Avent,Baby & Toddler > Nursing & Feeding > Bottle Warmers & Sterilizers,,NOT_IN_INVENTORY
 Baby & Toddler,183,332,LOW,RISER,Name it Bib 'NBNYvetti' kids,NAME IT,Baby & Toddler > Nursing & Feeding,"05715670052062,05715426132482",NOT_IN_INVENTORY
-Baby & Toddler,198,0,LOW,RELATIVE_DEMAND_CHANGE_TYPE_ENUM_UNSPECIFIED,Philips Avent Natural Response Nipple,Avent,Baby & Toddler > Nursing & Feeding > Baby Bottle Nipples & Liners,"08710103985143,08710103985129,08710103985105",IN_STOCK
+Baby & Toddler,198,0,LOW,RELATIVE_DEMAND_CHANGE_TYPE_ENUM_UNSPECIFIED,Philips Avent Natural Response Nipple,Avent,Baby & Toddler > Nursing & Feeding > Baby Bottle Nipples & Liners,"08710103985143,08710103985129,08710103985105",OUT_OF_STOCK
 Baby & Toddler,200,76,LOW,SINKER,BIBS Studio Colour Block Pacifier,BIBS,Baby & Toddler > Baby Health > Pacifiers & Teethers,"05713795266821,05713795267231,05713795267262",IN_STOCK
 Baby & Toddler,201,248,LOW,FLAT,Caramma Support Bottle,Caramma,Baby & Toddler > Nursing & Feeding > Baby Bottles,"05745001176006,05745001176013",IN_STOCK
 Baby & Toddler,207,220,LOW,FLAT,Philips Avent Ultra Start Pacifier 0-2m x2,Avent,Baby & Toddler > Baby Health > Pacifiers & Teethers,"08720689041287,08720689042079,08720689041959",OUT_OF_STOCK
@@ -4199,7 +4196,7 @@ Health & Beauty,67,31,HIGH,FLAT,Kerastase Elixir Ultime Oil,Kérastase,Health & 
 Health & Beauty,68,81,HIGH,RISER,Olaplex No.7 Bonding Oil,Olaplex,Health & Beauty > Personal Care > Hair Care > Hair Styling Products,"00850018802895,00850045076085,00896364002695",IN_STOCK
 Health & Beauty,69,54,HIGH,RISER,bark-denmark Hero Cream Mand,BARK™DNA,Health & Beauty > Personal Care > Cosmetics > Skin Care > Lotion & Moisturizer,,IN_STOCK
 Health & Beauty,70,112,MEDIUM,FLAT,Ostrza PHILIPS OneBlade 360 QP430/50 ostrze golarka,Philips,Health & Beauty > Personal Care > Shaving & Grooming,,NOT_IN_INVENTORY
-Health & Beauty,73,124,MEDIUM,FLAT,Acqua Di Gio Giorgio Armani Eau de Toilette,Armani,Health & Beauty > Personal Care > Cosmetics > Perfume & Cologne,"03360372058878,03614273955560,03614273955546",IN_STOCK
+Health & Beauty,73,124,MEDIUM,FLAT,Acqua Di Gio Giorgio Armani Eau de Toilette,Armani,Health & Beauty > Personal Care > Cosmetics > Perfume & Cologne,"03360372058878,03614273955560,03614273955546",OUT_OF_STOCK
 Health & Beauty,74,113,MEDIUM,FLAT,La Vie Est Belle Lancome Eau de Parfum,Lancôme,Health & Beauty > Personal Care > Cosmetics > Perfume & Cologne,"03605532612690,00885374055739,00746480031508",IN_STOCK
 Health & Beauty,79,91,MEDIUM,FLAT,AminoJern Ferrochel Kosttilskud,Diverse,Health & Beauty > Health Care > Fitness & Nutrition > Vitamins & Supplements,"05707366004011,05707366004028",NOT_IN_INVENTORY
 Health & Beauty,81,39,MEDIUM,SINKER,Kérastase Kerastase Genesis Bain Hydra-Fortifiant Shampoo,Kérastase,Health & Beauty > Personal Care > Hair Care > Shampoo & Conditioner,"03474636857814,03474637319021,03474637079208",IN_STOCK
@@ -4547,7 +4544,7 @@ Health & Beauty,790,745,VERY_LOW,FLAT,Purito Oat In Calming Gel Cream,PURITO,Hea
 Health & Beauty,794,616,VERY_LOW,FLAT,Ecooking Body Lotion,Ecooking,Health & Beauty > Personal Care > Cosmetics > Skin Care > Lotion & Moisturizer,"05712350501667,05712350501674,05712350503258",IN_STOCK
 Health & Beauty,798,1523,VERY_LOW,FLAT,"Philips Series 7000 All-in-one Trimmer, 14-in-1 Multigroom for face Head and Body",Philips,Health & Beauty > Personal Care > Shaving & Grooming,08720689040532,NOT_IN_INVENTORY
 Health & Beauty,799,590,VERY_LOW,FLAT,Dermalogica Intensive Moisture Balance,dermalogica,Health & Beauty > Personal Care > Cosmetics > Skin Care > Lotion & Moisturizer,"00666151032194,00666151033030,00666151033016",IN_STOCK
-Health & Beauty,807,464,VERY_LOW,SINKER,Lancome Miracle Eau de Parfum Spray,Lancôme,Health & Beauty > Personal Care > Cosmetics > Perfume & Cologne,"03147758029406,03147758029390,08431240027106",IN_STOCK
+Health & Beauty,807,464,VERY_LOW,SINKER,Lancome Miracle Eau de Parfum Spray,Lancôme,Health & Beauty > Personal Care > Cosmetics > Perfume & Cologne,"03147758029406,03147758029390,08431240027106",OUT_OF_STOCK
 Health & Beauty,811,370,VERY_LOW,SINKER,Too Faced Chocolate Soleil Blurring Matte Bronzer,Too Faced,Health & Beauty > Personal Care > Cosmetics > Makeup > Face Makeup,"00651986029112,00651986029136,00651986030019",NOT_IN_INVENTORY
 Health & Beauty,812,156,VERY_LOW,SINKER,Braun Series 7 72-c7200cc Epilator,Braun,Health & Beauty > Personal Care > Shaving & Grooming,"08700216647519,08700216644396,08006530471541",NOT_IN_INVENTORY
 Health & Beauty,818,776,VERY_LOW,FLAT,Yves Saint Laurent All Hours Hyper Bronzer,Saint Laurent,Health & Beauty > Personal Care > Cosmetics > Makeup > Face Makeup,"03614274068061,03614274068078,03614274068108",OUT_OF_STOCK
@@ -4779,7 +4776,7 @@ Health & Beauty,1320,1410,VERY_LOW,FLAT,iUNIK Beta Glucan Power Moisture Serum,i
 Health & Beauty,1321,1025,VERY_LOW,FLAT,L'Oréal Paris Lumi Glotion Natural Glow Enhancer,L'Oréal Paris,Health & Beauty > Personal Care > Cosmetics > Makeup > Face Makeup,03600524150594,NOT_IN_INVENTORY
 Health & Beauty,1322,2887,VERY_LOW,FLAT,L'Oreal Paris Elvive Hyaluron Plump Hydrating Shampoo,L'Oréal Paris,Health & Beauty > Personal Care > Hair Care > Shampoo & Conditioner,"03600524099312,03600524030278,03600524030292",NOT_IN_INVENTORY
 Health & Beauty,1325,1621,VERY_LOW,FLAT,L'Oréal Paris L'Oreal Paris Revitalift Filler Glass Skin Hydrogel Mask,L'Oréal Paris,Health & Beauty > Personal Care > Cosmetics > Skin Care > Skin Care Masks & Peels,"03600524259662,03600524259686",NOT_IN_INVENTORY
-Health & Beauty,1326,920,VERY_LOW,FLAT,Daisy Dream Eau de Toilette Marc Jacobs,Marc Jacobs,Health & Beauty > Personal Care > Cosmetics > Perfume & Cologne,"03607349764241,03607349764326",IN_STOCK
+Health & Beauty,1326,920,VERY_LOW,FLAT,Daisy Dream Eau de Toilette Marc Jacobs,Marc Jacobs,Health & Beauty > Personal Care > Cosmetics > Perfume & Cologne,"03607349764241,03607349764326",OUT_OF_STOCK
 Health & Beauty,1328,712,VERY_LOW,FLAT,Kosas Revealer Super Creamy + Brightening Concealer,Kosas,Health & Beauty > Personal Care > Cosmetics > Makeup > Face Makeup,"00810021891293,00810021890456,00810021891873",IN_STOCK
 Health & Beauty,1329,1511,VERY_LOW,FLAT,Aventus Creed,Creed,Health & Beauty > Personal Care > Cosmetics > Perfume & Cologne,"03508440505118,03508441001114,03508440251688",IN_STOCK
 Health & Beauty,1337,1775,VERY_LOW,FLAT,Oral-b Pro Cross Action Electric Brush Replacement 8006540893432,Oral-B,Health & Beauty > Personal Care > Oral Care > Toothbrush Accessories,08006540893432,NOT_IN_INVENTORY
@@ -4883,7 +4880,7 @@ Health & Beauty,1555,2030,VERY_LOW,FLAT,3D massager Beurer Shiatsu Mg 151,Beurer
 Health & Beauty,1557,1471,VERY_LOW,FLAT,Eyebrow Enhancing Serum 5ml,Sanzi Beauty,Health & Beauty > Personal Care > Cosmetics > Makeup > Eye Makeup,"05700002061621,05744007030879",IN_STOCK
 Health & Beauty,1558,744,VERY_LOW,FLAT,Real Techniques Au Naturale Makeup Brush Kit,Real Techniques,Health & Beauty > Personal Care > Cosmetics > Cosmetic Tools > Makeup Tools,00079625042665,NOT_IN_INVENTORY
 Health & Beauty,1560,2530,VERY_LOW,FLAT,LA MER Moisturizing Cream,La Mer,Health & Beauty > Personal Care > Cosmetics > Skin Care > Lotion & Moisturizer,"00747930000136,00747930061007,00747930000020",IN_STOCK
-Health & Beauty,1563,2217,VERY_LOW,FLAT,Redken All Soft All-In Mask,Redken,Health & Beauty > Personal Care > Hair Care > Shampoo & Conditioner,"00884486546333,00884486536716",OUT_OF_STOCK
+Health & Beauty,1563,2217,VERY_LOW,FLAT,Redken All Soft All-In Mask,Redken,Health & Beauty > Personal Care > Hair Care > Shampoo & Conditioner,"00884486546333,00884486536716",IN_STOCK
 Health & Beauty,1564,3472,VERY_LOW,FLAT,Armani Stronger With You EdT Set -lahjapakkaus,Armani,Health & Beauty > Personal Care > Cosmetics > Bath & Body Gift Sets,05414726097179,NOT_IN_INVENTORY
 Health & Beauty,1565,5102,VERY_LOW,FLAT,Scent Layering Discovery Collection,Jo Malone London,Health & Beauty > Personal Care > Cosmetics > Perfume & Cologne,00690251171460,NOT_IN_INVENTORY
 Health & Beauty,1566,1355,VERY_LOW,FLAT,Hydrating Shampoo Moroccanoil,Moroccanoil,Health & Beauty > Personal Care > Hair Care > Shampoo & Conditioner,"07290011521806,07290013627698,07290011521790",IN_STOCK
@@ -4957,7 +4954,6 @@ Health & Beauty,1724,1131,VERY_LOW,FLAT,Sol de Janeiro Brazilian Crush Cheirosa 
 Health & Beauty,1727,1498,VERY_LOW,FLAT,Nilens Jord Makeup Essentials Gaveæske,Nilens Jord,Health & Beauty > Personal Care > Cosmetics > Cosmetic Sets,05709994027691,NOT_IN_INVENTORY
 Health & Beauty,1728,1537,VERY_LOW,FLAT,Redken All Soft Argan 6-Oil,Redken,Health & Beauty > Personal Care > Hair Care > Hair Styling Products,"03474637287634,00884486452993",OUT_OF_STOCK
 Health & Beauty,1729,1338,VERY_LOW,FLAT,Medicube Age-R Booster Pro,Medicube,Health & Beauty > Personal Care > Cosmetics > Cosmetic Tools > Skin Care Tools,"08800256114481,08809960354732,08800256119417",IN_STOCK
-Health & Beauty,1731,1773,VERY_LOW,FLAT,Deodorant Salt & Stone,Salt & Stone,Health & Beauty > Personal Care > Deodorant & Anti-Perspirant,"00711221984627,00711221983866,00711221983880",OUT_OF_STOCK
 Health & Beauty,1732,2224,VERY_LOW,FLAT,Anastasia Beverly Hills Dipbrow Pomade,Anastasia Beverly Hills,Health & Beauty > Personal Care > Cosmetics > Makeup > Eye Makeup,"00689304051040,00689304051095,00689304051002",IN_STOCK
 Health & Beauty,1733,892,VERY_LOW,FLAT,Biotherm Aquathermale Invigorating Body Wash,Biotherm,Health & Beauty > Personal Care > Cosmetics > Bath & Body > Body Wash,03367729582017,IN_STOCK
 Health & Beauty,1734,1273,VERY_LOW,FLAT,Le Labo Santal 33 Eau de Parfum,Le Labo,Health & Beauty > Personal Care > Cosmetics > Perfume & Cologne,"00842185119739,00842185115878,00811901022516",IN_STOCK
@@ -5177,7 +5173,7 @@ Health & Beauty,2275,1419,VERY_LOW,FLAT,Kérastase Kerastase Genesis Masque Reco
 Health & Beauty,2276,2146,VERY_LOW,FLAT,Donna Karan DKNY Be Delicious Fresh Blossom Eau de Parfum Spray,DKNY,Health & Beauty > Personal Care > Cosmetics > Perfume & Cologne,"00085715950109,00022548173701,00085715950086",IN_STOCK
 Health & Beauty,2278,2768,VERY_LOW,FLAT,Burberry Hero Eau de Toilette Men,Burberry,Health & Beauty > Personal Care > Cosmetics > Perfume & Cologne,"03614229820782,03614229820799,03614229820805",IN_STOCK
 Health & Beauty,2280,3416,VERY_LOW,FLAT,L'Oréal Paris Lumi Bronze Le Stick Soleil Bronzer,L'Oréal Paris,Health & Beauty > Personal Care > Cosmetics > Makeup > Face Makeup,"03600524228132,03600524228156,03600524228125",OUT_OF_STOCK
-Health & Beauty,2285,1865,VERY_LOW,FLAT,Maison Margiela Replica Lazy Sunday Morning Eau de Toilette,Maison Margiela,Health & Beauty > Personal Care > Cosmetics > Perfume & Cologne,"03614273185820,03605521932464,03614274845105",OUT_OF_STOCK
+Health & Beauty,2285,1865,VERY_LOW,FLAT,Maison Margiela Replica Lazy Sunday Morning Eau de Toilette,Maison Margiela,Health & Beauty > Personal Care > Cosmetics > Perfume & Cologne,"03614273185820,03605521932464,03614274845105",IN_STOCK
 Health & Beauty,2287,1623,VERY_LOW,FLAT,Calvin Klein Eternity Eau de Parfum Spray Women,Calvin Klein,Health & Beauty > Personal Care > Cosmetics > Perfume & Cologne,"03616308016093,00088300601387,00088300601400",IN_STOCK
 Health & Beauty,2289,1327,VERY_LOW,FLAT,Estee Lauder DayWear Multi-Protection Anti-Oxidant Sheer Tint Release Moisturizer SPF 15,Estée Lauder,Health & Beauty > Personal Care > Cosmetics > Makeup > Face Makeup,00027131799047,IN_STOCK
 Health & Beauty,2290,1699,VERY_LOW,FLAT,Kérastase Hydration Essentials Duo,Kérastase,Health & Beauty > Personal Care > Hair Care > Hair Styling Products,03474637386146,NOT_IN_INVENTORY
@@ -5283,7 +5279,7 @@ Health & Beauty,2529,3096,VERY_LOW,FLAT,Yves Saint Laurent Libre Vanille Couture
 Health & Beauty,2530,3985,VERY_LOW,FLAT,Beurer BC 27 Blood Pressure Monitor,Beurer,Health & Beauty > Health Care > Biometric Monitors > Blood Pressure Monitors,04211125659042,NOT_IN_INVENTORY
 Health & Beauty,2531,1610,VERY_LOW,FLAT,Lancome Idole Eau de Toilette,Lancôme,Health & Beauty > Personal Care > Cosmetics > Perfume & Cologne,"03614274078541,03614274078558,03614274078565",IN_STOCK
 Health & Beauty,2537,5890,VERY_LOW,FLAT,Philips S2 Sensitive Electric brush Replacement 8 Units,Philips,Health & Beauty > Personal Care > Oral Care > Toothbrush Accessories,08720689036887,NOT_IN_INVENTORY
-Health & Beauty,2539,2805,VERY_LOW,FLAT,Kérastase Blond Absolu Blonde Guard Leave,Kérastase,Health & Beauty > Personal Care > Hair Care > Hair Styling Products,"03474637356644,03474637356620",OUT_OF_STOCK
+Health & Beauty,2539,2805,VERY_LOW,FLAT,Kérastase Blond Absolu Blonde Guard Leave,Kérastase,Health & Beauty > Personal Care > Hair Care > Hair Styling Products,"03474637356644,03474637356620",IN_STOCK
 Health & Beauty,2540,2609,VERY_LOW,FLAT,Medicube PDRN Pink Peptide Eye Cream,Medicube,Health & Beauty > Personal Care > Cosmetics > Skin Care > Lotion & Moisturizer,,NOT_IN_INVENTORY
 Health & Beauty,2541,1742,VERY_LOW,FLAT,Anua Heartleaf Pore Control Cleansing Oil,Anua,Health & Beauty > Personal Care > Cosmetics > Skin Care > Facial Cleansers,"08809640735790,08809640734687,08809640736544",NOT_IN_INVENTORY
 Health & Beauty,2543,2201,VERY_LOW,FLAT,Carolina Herrera Good Girl Jasmine Absolute,Carolina Herrera,Health & Beauty > Personal Care > Cosmetics > Perfume & Cologne,"08411061123591,08411061123607,08411061123614",IN_STOCK
@@ -5526,7 +5522,6 @@ Health & Beauty,3141,2770,VERY_LOW,FLAT,MAC Studio Radiance Face and Body Radian
 Health & Beauty,3146,3830,VERY_LOW,FLAT,K18 Future Faves Minis Set,K18,Health & Beauty > Personal Care > Hair Care > Hair Care Kits,00990022400097,NOT_IN_INVENTORY
 Health & Beauty,3148,2757,VERY_LOW,FLAT,KEVIN MURPHY Body.Builder,KEVIN.MURPHY,Health & Beauty > Personal Care > Hair Care > Hair Styling Products,"09339341026754,09339341026761,09339341007234",IN_STOCK
 Health & Beauty,3149,3197,VERY_LOW,FLAT,Clinique Moisture Surge Active Glow Serum,Clinique,Health & Beauty > Personal Care > Cosmetics > Skin Care > Lotion & Moisturizer,"00192333339428,00192333211762,00192333211779",IN_STOCK
-Health & Beauty,3150,4828,VERY_LOW,FLAT,Body Wash Salt & Stone,Salt & Stone,Health & Beauty > Personal Care > Cosmetics > Bath & Body > Body Wash,"00711221984603,00711221983729,00850063840057",IN_STOCK
 Health & Beauty,3151,5058,VERY_LOW,FLAT,Beauté Pacifique Body Care,Beauté Pacifique,Health & Beauty > Personal Care > Cosmetics > Bath & Body Gift Sets,05705676000549,NOT_IN_INVENTORY
 Health & Beauty,3152,6165,VERY_LOW,FLAT,Beurer Bs 59 Illuminated Mirror,Beurer,Health & Beauty > Personal Care > Cosmetics > Cosmetic Tools > Makeup Tools,04211125584108,IN_STOCK
 Health & Beauty,3154,1539,VERY_LOW,FLAT,Airbrush Bronzer Charlotte Tilbury,Charlotte Tilbury,Health & Beauty > Personal Care > Cosmetics > Makeup > Face Makeup,"05056446620871,05056446620888,05056446620895",OUT_OF_STOCK
@@ -5536,7 +5531,7 @@ Health & Beauty,3163,3528,VERY_LOW,FLAT,Olaplex No.5 Bond Shaper Hydrating Curl 
 Health & Beauty,3169,3193,VERY_LOW,FLAT,Tangle Teezer Ultimate Detangler,Tangle Teezer,Health & Beauty > Personal Care > Hair Care > Hair Styling Tools > Combs & Brushes,"05060926686011,05060926685991,05056851301525",NOT_IN_INVENTORY
 Health & Beauty,3171,1647,VERY_LOW,FLAT,Hugo By Hugo Boss Deodorant Spray 3.6 oz,HUGO BOSS,Health & Beauty > Personal Care > Deodorant & Anti-Perspirant,"04015400896630,06959150018738",NOT_IN_INVENTORY
 Health & Beauty,3175,4612,VERY_LOW,FLAT,JTI Zange HS 20 kabellos,Beurer,Health & Beauty > Personal Care > Hair Care > Hair Styling Tools > Hair Straighteners,,IN_STOCK
-Health & Beauty,3178,1324,VERY_LOW,FLAT,Kayali Yum Boujee Marshmallow 81,Kayali,Health & Beauty > Personal Care > Cosmetics > Perfume & Cologne,"06294018405276,06294018405269,06294018405283",NOT_IN_INVENTORY
+Health & Beauty,3178,1324,VERY_LOW,FLAT,Kayali Yum Boujee Marshmallow 81,Kayali,Health & Beauty > Personal Care > Cosmetics > Perfume & Cologne,"06294018405276,06294018405269,06294018405283",IN_STOCK
 Health & Beauty,3180,3121,VERY_LOW,FLAT,Elizabeth Arden Green Tea Gaveæske,Elizabeth Arden,Health & Beauty > Personal Care > Cosmetics > Bath & Body Gift Sets,,NOT_IN_INVENTORY
 Health & Beauty,3183,4142,VERY_LOW,FLAT,Bondi Sands 1 Hour Express Self Tanning Foam,Bondi Sands,Health & Beauty > Personal Care > Cosmetics > Skin Care > Tanning Products,"00810020172829,00810020171877",IN_STOCK
 Health & Beauty,3184,3897,VERY_LOW,FLAT,Color Wow Dream Coat for Curly Hair,Color Wow,Health & Beauty > Personal Care > Hair Care > Hair Styling Products,"05060150185304,05060150182303,05060150182341",OUT_OF_STOCK
@@ -5550,7 +5545,7 @@ Health & Beauty,3205,2969,VERY_LOW,FLAT,bamboo comb. Wide-tooth bamboo comb for 
 Health & Beauty,3206,2039,VERY_LOW,FLAT,Beauty by Calvin Klein Eau de Parfum Spray Women,Calvin Klein,Health & Beauty > Personal Care > Cosmetics > Perfume & Cologne,"03607340213267,03607340216046,03607340216008",OUT_OF_STOCK
 Health & Beauty,3207,3015,VERY_LOW,FLAT,Hugo Boss Boss Bottled,HUGO BOSS,Health & Beauty > Personal Care > Cosmetics > Bath & Body Gift Sets,03616307654005,IN_STOCK
 Health & Beauty,3208,5750,VERY_LOW,FLAT,Beurer Menstrual Relax,Beurer,Health & Beauty > Health Care > Occupational & Physical Therapy Equipment > Electrical Muscle Stimulators,04211125648541,IN_STOCK
-Health & Beauty,3210,2857,VERY_LOW,FLAT,Hairdryer Babyliss D215DE Black 2000 W,BaByliss,Health & Beauty > Personal Care > Hair Care > Hair Styling Tools > Hair Dryers,03030050185867,IN_STOCK
+Health & Beauty,3210,2857,VERY_LOW,FLAT,Hairdryer Babyliss D215DE Black 2000 W,BaByliss,Health & Beauty > Personal Care > Hair Care > Hair Styling Tools > Hair Dryers,03030050185867,OUT_OF_STOCK
 Health & Beauty,3215,0,VERY_LOW,RELATIVE_DEMAND_CHANGE_TYPE_ENUM_UNSPECIFIED,001 Pink The Plump and Glow Ritual Holiday Gift Set by Dior,Dior,Health & Beauty > Personal Care > Cosmetics > Makeup > Lip Makeup,03348901839020,NOT_IN_INVENTORY
 Health & Beauty,3216,1953,VERY_LOW,FLAT,Chanel Les Beiges Healthy Glow Sheer Powder,CHANEL,Health & Beauty > Personal Care > Cosmetics > Makeup > Face Makeup,"03145891852806,03145891858822,03145891858709",IN_STOCK
 Health & Beauty,3217,2537,VERY_LOW,FLAT,Narciso Rodriguez Musc Noir Rose Eau de Parfum For Women,Narciso Rodriguez,Health & Beauty > Personal Care > Cosmetics > Perfume & Cologne,"03423222055516,03423222055523,03423222055547",IN_STOCK
@@ -5635,7 +5630,7 @@ Health & Beauty,3418,0,VERY_LOW,RELATIVE_DEMAND_CHANGE_TYPE_ENUM_UNSPECIFIED,"Jo
 Health & Beauty,3422,4988,VERY_LOW,FLAT,Olaplex No.5P Blonde Enhancer Toning Conditioner,Olaplex,Health & Beauty > Personal Care > Hair Care > Shampoo & Conditioner,"00850045076290,00810177860563,00810177860570",IN_STOCK
 Health & Beauty,3424,2246,VERY_LOW,FLAT,Yves Saint Laurent Touche Eclat,Saint Laurent,Health & Beauty > Personal Care > Cosmetics > Makeup > Face Makeup,"03365440007017,03365440094352,03365440184756",IN_STOCK
 Health & Beauty,3425,1356,VERY_LOW,FLAT,Summer Fridays The Lip Butter Balm Minis,Summer Fridays,Health & Beauty > Personal Care > Cosmetics > Skin Care > Lip Balms & Treatments,00850073086346,NOT_IN_INVENTORY
-Health & Beauty,3432,635,VERY_LOW,FLAT,Philips Shaver Series 7000 S7882/55 Shaver,Philips,Health & Beauty > Personal Care > Shaving & Grooming,"08720689007894,08720689053990,08720689008488",IN_STOCK
+Health & Beauty,3432,635,VERY_LOW,FLAT,Philips Shaver Series 7000 S7882/55 Shaver,Philips,Health & Beauty > Personal Care > Shaving & Grooming,"08720689007894,08720689053990,08720689008488",OUT_OF_STOCK
 Health & Beauty,3434,3379,VERY_LOW,FLAT,Nilens Jord Stick Eyeshadow,Nilens Jord,Health & Beauty > Personal Care > Cosmetics > Makeup > Eye Makeup,"05709994021514,05709994015667,05709994021521",IN_STOCK
 Health & Beauty,3436,6045,VERY_LOW,FLAT,Moroccanoil Overnight Leave In Mask,Moroccanoil,Health & Beauty > Personal Care > Hair Care > Shampoo & Conditioner,"07290121932288,07290121932295",IN_STOCK
 Health & Beauty,3439,2145,VERY_LOW,FLAT,Anua Niacinamide 10% TXA 3% Serum 10ml,Anua,Health & Beauty > Personal Care > Cosmetics > Skin Care > Lotion & Moisturizer,08809640739309,NOT_IN_INVENTORY
@@ -5709,7 +5704,7 @@ Health & Beauty,3611,2300,VERY_LOW,FLAT,HH Simonsen Wonder Brush Midi,HH Simonse
 Health & Beauty,3612,2590,VERY_LOW,FLAT,Chanel Chance Eau Splendide Eau de Parfum,Ateliê Perfumaria,Health & Beauty > Personal Care > Cosmetics > Perfume & Cologne,"03145891362008,03145891362107,03145891362206",IN_STOCK
 Health & Beauty,3613,3592,VERY_LOW,FLAT,Braun NEVO 15000C Silver Electric shaver,Braun,Health & Beauty > Personal Care > Shaving & Grooming,08700216917575,NOT_IN_INVENTORY
 Health & Beauty,3616,2444,VERY_LOW,FLAT,Sanzi Beauty SERUM FOUNDATION,Sanzi Beauty,Health & Beauty > Personal Care > Cosmetics > Makeup > Face Makeup,,IN_STOCK
-Health & Beauty,3619,2031,VERY_LOW,FLAT,Aesop Resurrection Aromatique Hand Balm,Aesop,Health & Beauty > Personal Care > Cosmetics > Skin Care > Lotion & Moisturizer,"03614274581096,03614274581058",IN_STOCK
+Health & Beauty,3619,2031,VERY_LOW,FLAT,Aesop Resurrection Aromatique Hand Balm,Aesop,Health & Beauty > Personal Care > Cosmetics > Skin Care > Lotion & Moisturizer,"03614274581096,03614274581058",OUT_OF_STOCK
 Health & Beauty,3621,6076,VERY_LOW,FLAT,OLEHENRIKSEN Mini Moisturizer + Eye Cream Glow Strong,OLEHENRIKSEN,Health & Beauty > Personal Care > Cosmetics > Skin Care > Lotion & Moisturizer,00840026662352,OUT_OF_STOCK
 Health & Beauty,3624,3586,VERY_LOW,FLAT,Woods COPENHAGEN Daily Hydra Cream,Woods Copenhagen,Health & Beauty > Personal Care > Cosmetics > Skin Care > Lotion & Moisturizer,"05712350140200,05744002030881",IN_STOCK
 Health & Beauty,3625,2428,VERY_LOW,FLAT,Anua PDRN Hyaluronic Acid Capsule 100 Serum,Anua,Health & Beauty > Personal Care > Cosmetics > Skin Care > Lotion & Moisturizer,"08809640736667,08809640738616",NOT_IN_INVENTORY
@@ -5765,7 +5760,6 @@ Health & Beauty,3760,6320,VERY_LOW,FLAT,Babyliss Smooth Styler St242e Hair Strai
 Health & Beauty,3761,3480,VERY_LOW,FLAT,Philips Shaver Series 3000 SH30/50 Replacement Blades,Philips,Health & Beauty > Personal Care > Shaving & Grooming,08710103767091,NOT_IN_INVENTORY
 Health & Beauty,3762,3284,VERY_LOW,FLAT,Rituals The Ritual of Sakura Hand Balm,Rituals,Health & Beauty > Personal Care > Cosmetics > Skin Care > Lotion & Moisturizer,"08719134190892,08719134186475",OUT_OF_STOCK
 Health & Beauty,3767,5382,VERY_LOW,FLAT,Clean Classic Vanilla Cloud Eau de Parfum,CLEAN,Health & Beauty > Personal Care > Cosmetics > Perfume & Cologne,00874034014971,IN_STOCK
-Health & Beauty,3769,4114,VERY_LOW,FLAT,Body Mist SALT & STONE,Salt & Stone,Health & Beauty > Personal Care > Cosmetics > Perfume & Cologne,"00850073050835,00850073050828,00850063840415",OUT_OF_STOCK
 Health & Beauty,3773,3762,VERY_LOW,FLAT,Initio Parfums Side Effect Eau de Parfum,Initio Parfums Privés,Health & Beauty > Personal Care > Cosmetics > Perfume & Cologne,03701415900073,NOT_IN_INVENTORY
 Health & Beauty,3776,3235,VERY_LOW,FLAT,COSRX The Peptide Collagen Hydrogel Eye Patch,COSRX,Health & Beauty > Personal Care > Cosmetics > Skin Care > Skin Care Masks & Peels,"08809598456983,08800311121508",NOT_IN_INVENTORY
 Health & Beauty,3778,3275,VERY_LOW,FLAT,"L’Oral Paris Elvital Glycolic Gloss Serum for Dull and Dull Hair, Hair Care for Intense Smoothness and Ultimate Shine",L'Oréal Paris,Health & Beauty > Personal Care > Hair Care > Hair Styling Products,"03600524135447,03600524228910",NOT_IN_INVENTORY
@@ -5822,7 +5816,7 @@ Health & Beauty,3888,3406,VERY_LOW,FLAT,Clinique Lash Power Long Wearing Mascara
 Health & Beauty,3890,4500,VERY_LOW,FLAT,Ole Henriksen Truth Serum,OLEHENRIKSEN,Health & Beauty > Personal Care > Cosmetics > Skin Care > Lotion & Moisturizer,00840026653961,IN_STOCK
 Health & Beauty,3892,6631,VERY_LOW,FLAT,Shea Essentials by The Body Shop for Women,The Body Shop,Health & Beauty > Personal Care > Cosmetics > Bath & Body Gift Sets,05028197492830,NOT_IN_INVENTORY
 Health & Beauty,3895,4367,VERY_LOW,FLAT,L'Oreal Professionnel Vitamino Color Shampoo,L'Oréal Paris,Health & Beauty > Personal Care > Hair Care > Shampoo & Conditioner,"03474636975945,03474636975976,03474636975518",IN_STOCK
-Health & Beauty,3901,0,VERY_LOW,RELATIVE_DEMAND_CHANGE_TYPE_ENUM_UNSPECIFIED,Redken Hydrating Curl Cream,Redken,Health & Beauty > Personal Care > Hair Care > Hair Styling Products,03474637214739,OUT_OF_STOCK
+Health & Beauty,3901,0,VERY_LOW,RELATIVE_DEMAND_CHANGE_TYPE_ENUM_UNSPECIFIED,Redken Hydrating Curl Cream,Redken,Health & Beauty > Personal Care > Hair Care > Hair Styling Products,03474637214739,IN_STOCK
 Health & Beauty,3904,4101,VERY_LOW,FLAT,Hugo Boss The Scent Elixir Men Parfum,HUGO BOSS,Health & Beauty > Personal Care > Cosmetics > Perfume & Cologne,"03616305040626,03616305040633,03616305169198",IN_STOCK
 Health & Beauty,3905,2661,VERY_LOW,FLAT,Nilens Jord Duo Concealer Concealer,Nilens Jord,Health & Beauty > Personal Care > Cosmetics > Makeup > Face Makeup,"05709994014684,05709994014691,05709994021651",IN_STOCK
 Health & Beauty,3913,4730,VERY_LOW,FLAT,Round Lab 1025 Dokdo Toner,Round Lab,Health & Beauty > Personal Care > Cosmetics > Skin Care > Toners & Astringents,"08809657114731,08809657115387,08809657114748",IN_STOCK
@@ -5873,7 +5867,6 @@ Health & Beauty,4006,4992,VERY_LOW,FLAT,Valentino Donna Born in Roma Rendez-Vous
 Health & Beauty,4007,3250,VERY_LOW,FLAT,Dermalogica Super Rich Repair,dermalogica,Health & Beauty > Personal Care > Cosmetics > Skin Care > Lotion & Moisturizer,"00666151030978,00666151115026,00666151112445",OUT_OF_STOCK
 Health & Beauty,4009,3900,VERY_LOW,FLAT,Kevin Murphy Full Potential Plumping Trio,KEVIN.MURPHY,Health & Beauty > Personal Care > Hair Care > Hair Care Kits,09339341065760,NOT_IN_INVENTORY
 Health & Beauty,4010,4232,VERY_LOW,FLAT,Xlash Calming Eye Gels Patches x30 Pairs,Xlash,Health & Beauty > Personal Care > Cosmetics > Skin Care > Skin Care Masks & Peels,07350128931612,IN_STOCK
-Health & Beauty,4012,0,VERY_LOW,RELATIVE_DEMAND_CHANGE_TYPE_ENUM_UNSPECIFIED,Body Lotion Salt & Stone,Salt & Stone,Health & Beauty > Personal Care > Cosmetics > Skin Care > Lotion & Moisturizer,"00850063840279,00850063840101,00850063840408",NOT_IN_INVENTORY
 Health & Beauty,4015,5070,VERY_LOW,FLAT,Philips 7000 series Body Groomer BG7475/15 2D flex head and dual trim-shave system,Philips,Health & Beauty > Personal Care > Shaving & Grooming,08720689027090,NOT_IN_INVENTORY
 Health & Beauty,4018,4357,VERY_LOW,FLAT,Select Tennis elbow-caps Tennis elbow-caps,SELECT,Health & Beauty > Health Care > Supports & Braces,05703543703227,NOT_IN_INVENTORY
 Health & Beauty,4021,6455,VERY_LOW,FLAT,Medicube Pdrn Glow Essentials Kit,Medicube,Health & Beauty > Personal Care > Cosmetics > Skin Care,08800366244573,NOT_IN_INVENTORY
@@ -6001,7 +5994,7 @@ Health & Beauty,4313,4550,VERY_LOW,FLAT,Carolina Herrera Good Girl Crystal Class
 Health & Beauty,4314,4577,VERY_LOW,FLAT,The Ordinary Sulfur 10% Powder-to-Cream Concentrate,The Ordinary,Health & Beauty > Personal Care > Cosmetics > Skin Care > Lotion & Moisturizer,00769915235401,IN_STOCK
 Health & Beauty,4315,2652,VERY_LOW,FLAT,Medik8 Crystal Retinal Night Serum 30ml,Medik8,Health & Beauty > Personal Care > Cosmetics > Skin Care > Lotion & Moisturizer,,NOT_IN_INVENTORY
 Health & Beauty,4316,6376,VERY_LOW,FLAT,Phantom Eau de Toilette Paco Rabanne,Paco Rabanne,Health & Beauty > Personal Care > Cosmetics > Perfume & Cologne,"03349668582365,03349668582297,03349668678662",IN_STOCK
-Health & Beauty,4317,2521,VERY_LOW,FLAT,Biotherm Eau D'Energie Body Milk 400ml,Biotherm,Health & Beauty > Personal Care > Cosmetics > Skin Care > Lotion & Moisturizer,03614274042979,IN_STOCK
+Health & Beauty,4317,2521,VERY_LOW,FLAT,Biotherm Eau D'Energie Body Milk 400ml,Biotherm,Health & Beauty > Personal Care > Cosmetics > Skin Care > Lotion & Moisturizer,03614274042979,OUT_OF_STOCK
 Health & Beauty,4318,0,VERY_LOW,RELATIVE_DEMAND_CHANGE_TYPE_ENUM_UNSPECIFIED,Rituals Hair Care Collection Gift Set,Rituals,Health & Beauty > Personal Care > Hair Care > Shampoo & Conditioner,08719134208641,IN_STOCK
 Health & Beauty,4319,1119,VERY_LOW,FLAT,Dior Miss Dior Parfum,Dior,Health & Beauty > Personal Care > Cosmetics > Perfume & Cologne,"03348901708944,03348901708937,03348901708920",IN_STOCK
 Health & Beauty,4321,5065,VERY_LOW,FLAT,Peter Thomas Roth Instant FIRMx Temporary Eye Tightener,Peter Thomas Roth,Health & Beauty > Personal Care > Cosmetics > Skin Care > Lotion & Moisturizer,"00670367357033,00670367357019",IN_STOCK
@@ -7733,7 +7726,7 @@ Home & Garden,4794,9243,VERY_LOW,FLAT,Ferm Living Day Tea Towel,ferm LIVING,Home
 Home & Garden,4795,3548,VERY_LOW,FLAT,Eva Solo Legio Nova Ramen Bowl,Eva Solo,Home & Garden > Kitchen & Dining > Tableware > Dinnerware > Bowls,"05706631260848,05706631260787,05706631260817",IN_STOCK
 Home & Garden,4799,7618,VERY_LOW,FLAT,Georg Jensen Damask Cushion,Georg Jensen,Home & Garden > Decor > Throw Pillows,"05708150213039,05708150230302",NOT_IN_INVENTORY
 Home & Garden,4805,3147,VERY_LOW,FLAT,Sirius Sille Rechargeable LED Pillar Candle,Sirius,Home & Garden > Decor > Home Fragrances > Candles,"05707310806227,05707310806104,05707310806258",IN_STOCK
-Home & Garden,4806,5035,VERY_LOW,FLAT,Frederik Bagger Crispy Aqua Set 10344,Frederik Bagger,Home & Garden > Kitchen & Dining > Tableware > Drinkware > Tumblers,05712723103443,IN_STOCK
+Home & Garden,4806,5035,VERY_LOW,FLAT,Frederik Bagger Crispy Aqua Set 10344,Frederik Bagger,Home & Garden > Kitchen & Dining > Tableware > Drinkware > Tumblers,05712723103443,OUT_OF_STOCK
 Home & Garden,4807,3904,VERY_LOW,FLAT,Kay Bojesen Story Bird Passion,Kay Bojesen,Home & Garden > Decor > Artwork,05709513398271,NOT_IN_INVENTORY
 Home & Garden,4809,5306,VERY_LOW,FLAT,Georg Jensen Bernadotte Serving Platter,Georg Jensen,Home & Garden > Kitchen & Dining > Tableware > Serveware > Serving Platters,05713275205159,IN_STOCK
 Home & Garden,4810,3476,VERY_LOW,FLAT,Sabre Paris Bistrot Cutlery Set,Sabre Paris,Home & Garden > Kitchen & Dining > Tableware > Flatware > Flatware Sets,"03700068485401,03665270049950,03665270042210",NOT_IN_INVENTORY
@@ -8095,7 +8088,7 @@ Home & Garden,6117,2305,VERY_LOW,FLAT,Lyngby Porcelæn Twist Vas H18 cm Vit Pors
 Home & Garden,6120,2027,VERY_LOW,FLAT,Borg Living Sengetøj Zodiac Stjernebillede,Borg Living,Home & Garden > Linens & Bedding > Bedding > Duvet Covers,"05704039386849,05704039522445,05704039522452",NOT_IN_INVENTORY
 Home & Garden,6121,11383,VERY_LOW,FLAT,Fiskars Functional Form Spatula 1027300,Fiskars,Home & Garden > Kitchen & Dining > Kitchen Tools & Utensils > Spatulas,06424002009672,OUT_OF_STOCK
 Home & Garden,6131,4191,VERY_LOW,FLAT,GreenPan Barcelona Frying Pan,GreenPan,Home & Garden > Kitchen & Dining > Cookware & Bakeware > Cookware > Skillets & Frying Pans,"04895156639022,04895156639008,04895156639015",IN_STOCK
-Home & Garden,6137,6374,VERY_LOW,FLAT,Georg Jensen Hanukkah Menorah White Candles 10020367,Georg Jensen,Home & Garden > Decor > Home Fragrances > Candles,05713275245605,IN_STOCK
+Home & Garden,6137,6374,VERY_LOW,FLAT,Georg Jensen Hanukkah Menorah White Candles 10020367,Georg Jensen,Home & Garden > Decor > Home Fragrances > Candles,05713275245605,OUT_OF_STOCK
 Home & Garden,6138,5432,VERY_LOW,FLAT,Eva Solo Wide Vacuum Jug,Eva Solo,Home & Garden > Kitchen & Dining > Tableware > Serveware > Serving Pitchers & Carafes,,NOT_IN_INVENTORY
 Home & Garden,6170,0,VERY_LOW,RELATIVE_DEMAND_CHANGE_TYPE_ENUM_UNSPECIFIED,Philips Smart Lighting 10m String Lights,Philips,Home & Garden > Lighting > Light Ropes & Strings,08721103162854,NOT_IN_INVENTORY
 Home & Garden,6172,4714,VERY_LOW,FLAT,Polspotten Skinny Drip lysestager,Pols Potten,Home & Garden > Decor > Home Fragrance Accessories > Candle Holders,,NOT_IN_INVENTORY
@@ -8531,7 +8524,7 @@ Home & Garden,7842,10969,VERY_LOW,FLAT,Pegasus 180 Folding Drying Rack Leifheit,
 Home & Garden,7845,13632,VERY_LOW,FLAT,Georg Jensen Damask 100% Cotton Damask Terry Towels,Georg Jensen,Home & Garden > Linens & Bedding > Towels > Bath Towels & Washcloths,05715436011524,NOT_IN_INVENTORY
 Home & Garden,7848,8609,VERY_LOW,FLAT,Salt or Pepper Grinder,Eva Solo,Home & Garden > Kitchen & Dining > Kitchen Tools & Utensils > Spice Grinders,,NOT_IN_INVENTORY
 Home & Garden,7852,8701,VERY_LOW,FLAT,Kähler Porcelánová miska Hammershøi Christmas Ø 21 cm,Kähler,Home & Garden > Kitchen & Dining > Tableware > Dinnerware > Bowls,05703779191416,NOT_IN_INVENTORY
-Home & Garden,7859,12753,VERY_LOW,FLAT,Georg Jensen 2026 Christmas Mobile,Georg Jensen,Home & Garden > Decor > Seasonal & Holiday Decorations > Holiday Ornaments,05713275276449,IN_STOCK
+Home & Garden,7859,12753,VERY_LOW,FLAT,Georg Jensen 2026 Christmas Mobile,Georg Jensen,Home & Garden > Decor > Seasonal & Holiday Decorations > Holiday Ornaments,05713275276449,NOT_IN_INVENTORY
 Home & Garden,7864,3415,VERY_LOW,FLAT,Peugeot Paris Pepper Mill,Peugeot,Home & Garden > Kitchen & Dining > Kitchen Tools & Utensils > Spice Grinders,"04006950023461,04006950090432,04006950090449",NOT_IN_INVENTORY
 Home & Garden,7866,13147,VERY_LOW,FLAT,Siemens ed811bs16e Kochfeld,Siemens,Home & Garden > Kitchen & Dining > Kitchen Appliances > Cooktops,04242003946268,NOT_IN_INVENTORY
 Home & Garden,7867,5643,VERY_LOW,FLAT,Klippan Yllefabrik Magda uldtæppe,Klippan,Home & Garden > Decor > Rugs,,NOT_IN_INVENTORY
@@ -8609,7 +8602,7 @@ Home & Garden,8137,5499,VERY_LOW,FLAT,Hario V60 Ceramic Coffee Dripper,HARIO,Hom
 Home & Garden,8151,0,VERY_LOW,RELATIVE_DEMAND_CHANGE_TYPE_ENUM_UNSPECIFIED,Amber Julekalender Summerbird,Summerbird,Home & Garden > Decor > Seasonal & Holiday Decorations > Advent Calendars,,NOT_IN_INVENTORY
 Home & Garden,8154,0,VERY_LOW,RELATIVE_DEMAND_CHANGE_TYPE_ENUM_UNSPECIFIED,Kenwood Kwl 90244 Xl Kneader Mixer,Kenwood,Home & Garden > Kitchen & Dining > Kitchen Appliances > Food Mixers & Blenders,05011423206141,NOT_IN_INVENTORY
 Home & Garden,8159,6818,VERY_LOW,FLAT,Mollie Klarborg Elf,Klarborg,Home & Garden > Decor > Artwork,05714792554751,NOT_IN_INVENTORY
-Home & Garden,8160,5488,VERY_LOW,FLAT,Georg Jensen 2026 Glass Baubles,Georg Jensen,Home & Garden > Decor > Seasonal & Holiday Decorations > Holiday Ornaments,05713275276982,IN_STOCK
+Home & Garden,8160,5488,VERY_LOW,FLAT,Georg Jensen 2026 Glass Baubles,Georg Jensen,Home & Garden > Decor > Seasonal & Holiday Decorations > Holiday Ornaments,05713275276982,NOT_IN_INVENTORY
 Home & Garden,8161,8269,VERY_LOW,FLAT,Mette Ditmer Soft Bath Mat 50x80 cm sofbmb,Mette Ditmer,Home & Garden > Bathroom Accessories > Bath Mats & Rugs,"05706241956773,05706241956797,05706241959323",NOT_IN_INVENTORY
 Home & Garden,8163,5773,VERY_LOW,FLAT,KitchenAid Kettle 5kek1522e,KitchenAid,Home & Garden > Kitchen & Dining > Kitchen Appliances,"05413184151058,08003437602139,05413184151034",IN_STOCK
 Home & Garden,8166,5000,VERY_LOW,FLAT,OBH Nordica Prime Mix -tehosekoitin,OBH Nordica,Home & Garden > Kitchen & Dining > Kitchen Appliances > Food Mixers & Blenders,05708642077392,NOT_IN_INVENTORY
