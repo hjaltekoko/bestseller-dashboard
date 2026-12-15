@@ -110,13 +110,13 @@ details.help summary{cursor:pointer;font-weight:600}
   <section class="panel zone">
     <div>
       <div class="eyebrow">Zone of tolerance</div>
-      <div class="row"><span class="big num" id="zoneV">5,0%<small>above the cheapest competitor</small></span></div>
+      <div class="row"><span class="big num" id="zoneV">5,0%<small>above the market price</small></span></div>
       <input type="range" id="zone" min="0" max="50" step="0.5" value="5" aria-label="Zone of tolerance in percent">
       <div class="row" style="margin-top:6px">
         <label>Exact value <input type="number" id="zoneN" min="-50" max="200" step="0.5" value="5"> %</label>
         <label><input type="checkbox" id="allDen"> Share of all PriceShape products (not only those with a competitor price)</label>
       </div>
-      <p>A product is <b>within the zone</b> when our price is at most this much above the cheapest competitor's price, or cheaper. Those are the products a price-sensitive shopper would not abandon on the product page because of price alone. Counts update as you move the slider.</p>
+      <p>A product is <b>within the zone</b> when our price is at most this much above the market price, or cheaper. Those are the products a price-sensitive shopper would not abandon on the product page because of price alone. Counts update as you move the slider.</p>
     </div>
     <div class="kpis" id="kpis" style="margin:0;min-width:320px"></div>
   </section>
@@ -160,11 +160,12 @@ details.help summary{cursor:pointer;font-weight:600}
   <section class="panel">
     <details class="help"><summary>Definitions</summary>
       <dl class="defs">
-        <dt>Zone of tolerance</dt><dd>The highest premium over the cheapest competitor that we assume a shopper accepts without leaving the product page. Set it with the slider; the default is 5%.</dd>
-        <dt>Compared products</dt><dd>The brand's PriceShape products that have a competitor price (vendor 1). Only these can be judged against the zone.</dd>
-        <dt>Within zone, share within zone</dt><dd>Compared products whose price is at most the zone above the cheapest competitor, or below it. The share divides by compared products, or by all PriceShape products when the checkbox is on.</dd>
-        <dt>Cheaper than market</dt><dd>Compared products where our price is strictly below the cheapest competitor. The same as the zone at 0%.</dd>
-        <dt>Median premium</dt><dd>The middle premium over the cheapest competitor among the products where we are dearer, the same figure as on the Brand Coverage Map. Products where we are cheaper or at the same price are left out, so a brand that is never dearer shows a dash.</dd>
+        <dt>Zone of tolerance</dt><dd>The highest premium over the market price that we assume a shopper accepts without leaving the product page. Set it with the slider; the default is 5%.</dd>
+        <dt>Market price</dt><dd>The competitor price a product is compared with: the market price, or the second cheapest when the cheapest is out of stock. The same rule as on the Brand Coverage Map.</dd>
+        <dt>Compared products</dt><dd>The brand's PriceShape products that have a competitor price. Only these can be judged against the zone.</dd>
+        <dt>Within zone, share within zone</dt><dd>Compared products whose price is at most the zone above the market price, or below it. The share divides by compared products, or by all PriceShape products when the checkbox is on.</dd>
+        <dt>Cheaper than market</dt><dd>Compared products where our price is strictly below the market price. The same as the zone at 0%.</dd>
+        <dt>Median premium</dt><dd>The middle premium over the market price among the products where we are dearer, the same figure as on the Brand Coverage Map. Products where we are cheaper or at the same price are left out, so a brand that is never dearer shows a dash.</dd>
         <dt>Bestsellers compared, bestsellers within zone</dt><dd>In-stock bestsellers from Google's lists matched to a PriceShape product by GTIN and having a competitor price. When a bestseller has several variants, its best (lowest) premium is used. Share divides by bestsellers compared.</dd>
         <dt>Index, not on permanent sale / Index, permanent sale</dt><dd>The market index split by the brand's current discounting: products discounted less than 30% today (the ones a campaign would move) and products discounted 30% or more (treated as permanent sale). Hover the cell for the product counts behind each. The two recombine to the brand's overall market index.</dd>
         <dt>Other columns</dt><dd>Coverage, market index, campaign status, discount coverage and permanent-sale share are the same figures as on the Brand Coverage Map, from this morning's run.</dd>
@@ -233,7 +234,7 @@ function compute(r,limit){ const within=countLE(r.p,limit); const den=F.allDen?r
 function filtered(){ const q=norm(F.q); return ROWS.filter(r=>(!LIST||LIST.set.has(r.norm))&&(!q||r.norm.includes(q))&&(!F.cats.length||F.cats.includes(r.cat))&&(!F.buyers.length||F.buyers.includes(r.buyer))&&r.cmp>=F.minCmp&&(F.camp==="all"||(F.camp==="on")===r.camp)&&(F.listed==="all"||(F.listed==="listed")===r.listed)); }
 const COLS=[["brand","Brand",0],["cat","Category",0],["buyer","Head buyer",0],["inStock","In-stock bestsellers",1],["cov","Coverage",1],["mi","Market index",1],["affMi","Index, not on permanent sale",1],["lockMi","Index, permanent sale",1],["camp","Campaign",0],["disc","Discounted now",1],["high","Permanent sale",1],["ps","PriceShape products",1],["cmp","Compared",1],["cheaperShare","Cheaper than market",1],["med","Median premium (above market)",1],["within","Within zone",1,"z"],["withinShare","Share within zone",1,"z"],["bsCmp","Bestsellers compared",1],["bsWithin","Bestsellers within zone",1,"z"],["bsWithinShare","Share of bestsellers within zone",1,"z"]];
 let LAST=[];
-function render(){ readInputs(); const limit=zoneLimit(); $("#zoneV").innerHTML=fmtPctS(limit/1000).replace("+","")+'<small>'+(limit<0?'below the cheapest competitor':'above the cheapest competitor')+'</small>'; const rows=filtered().map(r=>({...r,...compute(r,limit),bsCmp:r.bs.length})); LAST=rows;
+function render(){ readInputs(); const limit=zoneLimit(); $("#zoneV").innerHTML=fmtPctS(limit/1000).replace("+","")+'<small>'+(limit<0?'below the market price':'above the market price')+'</small>'; const rows=filtered().map(r=>({...r,...compute(r,limit),bsCmp:r.bs.length})); LAST=rows;
   // KPIs
   const cmp=rows.reduce((a,r)=>a+r.cmp,0), within=rows.reduce((a,r)=>a+r.within,0), ps=rows.reduce((a,r)=>a+r.ps,0), bsc=rows.reduce((a,r)=>a+r.bsCmp,0), bsw=rows.reduce((a,r)=>a+r.bsWithin,0), cheaper=rows.reduce((a,r)=>a+r.cheaper,0);
   const den=F.allDen?ps:cmp;
