@@ -36,7 +36,7 @@ button{cursor:pointer}
 header.top{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:flex-end;justify-content:space-between;margin-bottom:16px}
 .status{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--ink-2)}
 .dot{width:8px;height:8px;border-radius:50%;background:var(--good);display:inline-block}.dot.warn{background:var(--warn)}.dot.crit{background:var(--crit)}
-.banner{border:1px solid var(--crit);background:var(--surface);padding:10px 14px;border-radius:8px;margin-bottom:14px;font-size:13px}
+.banner{border:1px solid var(--crit);background:var(--surface);padding:10px 14px;border-radius:8px;margin-bottom:14px;font-size:13px}.banner.warn{border-color:var(--warn)}
 .panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:14px}
 .zone{display:grid;grid-template-columns:1fr auto;gap:12px 28px;align-items:center}
 @media (max-width:800px){.zone{grid-template-columns:1fr}}
@@ -216,7 +216,13 @@ async function loadData(){
   CATS=[...new Set(ROWS.map(r=>r.cat))].sort((a,b)=>a.localeCompare(b,"da",{numeric:true}));
   BUYERS=[...new Set(ROWS.map(r=>r.buyer))].sort((a,b)=>a.localeCompare(b,"da",{numeric:true}));
   const when=meta&&meta.generated_at?new Date(meta.generated_at).toLocaleString("da-DK",{dateStyle:"short",timeStyle:"short"}):null;
-  st.innerHTML='<span class="dot"></span><span>'+ROWS.length.toLocaleString("da-DK")+' brands · '+ROWS.reduce((a,r)=>a+r.cmp,0).toLocaleString("da-DK")+' compared products'+(when?' · data from '+when:'')+'</span>';
+  // Bestseller figures kept from an earlier run while prices are from this one.
+  const EARLIER=meta&&meta.bestsellers&&meta.bestsellers.source==="last_good"?meta.bestsellers:null;
+  const rejected=meta&&meta.quality==="rejected";
+  const day=v=>{ const t=v?new Date(v):null; return t&&!isNaN(t)?t.toLocaleDateString("da-DK",{dateStyle:"short"}):"unknown date"; };
+  st.innerHTML='<span class="dot'+(EARLIER||rejected?' warn':'')+'"></span><span>'+ROWS.length.toLocaleString("da-DK")+' brands · '+ROWS.reduce((a,r)=>a+r.cmp,0).toLocaleString("da-DK")+' compared products'+(when?' · '+(EARLIER?'prices from ':'data from ')+when:'')+(EARLIER?' · bestseller list from '+esc(day(EARLIER.report_date))+' (earlier list)':'')+'</span>';
+  if(rejected){ banner.hidden=false; banner.className="banner"; banner.innerHTML='<b>The latest run failed the sanity check, and this page shows it as delivered.</b> '+esc((meta.quality_reasons||[]).join("; "))+'. Read the figures with care until the next run passes.'; }
+  else if(EARLIER){ banner.hidden=false; banner.className="banner warn"; banner.innerHTML='<b>Prices are up to date. The bestseller figures are from an earlier list.</b> Google\'s newest bestseller list (snapshot '+esc(day(EARLIER.rejected_report_date))+') failed the sanity check and was set aside: '+esc((EARLIER.reasons||[]).join("; "))+'. Until a new list passes the check, the bestseller columns (in-stock bestsellers, coverage and bestsellers within zone) use the last list that passed: snapshot '+esc(day(EARLIER.report_date))+', fetched '+esc(day(EARLIER.fetched_at))+'. Price positions are from the latest run'+(when?', '+esc(when):'')+'.'; }
   buildMenus(); syncMenus(); render();
 }
 function buildMenus(){ const mk=(id,items,key,label)=>{ const m=$(id); m.innerHTML='<div class="tools"><button data-a="all">Select all</button><button data-a="none">Clear</button></div>'+items.map(v=>'<label><input type="checkbox" value="'+esc(v)+'"> '+esc(v)+'</label>').join(""); m.addEventListener("change",()=>{ F[label]=[...m.querySelectorAll("input:checked")].map(i=>i.value); syncMenus(); render(); }); m.querySelectorAll(".tools button").forEach(b=>b.addEventListener("click",e=>{ e.preventDefault(); m.querySelectorAll("input").forEach(i=>i.checked=b.dataset.a==="all"); F[label]=b.dataset.a==="all"?items.slice():[]; syncMenus(); render(); })); }; mk("#menu-cat",CATS,"cat","cats"); mk("#menu-buyer",BUYERS,"buyer","buyers"); }
