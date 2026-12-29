@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-28T08:16:34Z",
+  "generated_at": "2026-12-29T08:16:35Z",
   "merchant_report_date": "2026-12-14",
-  "brands": 3666,
-  "in_stock_bestsellers": 3165,
-  "suggestions": 12609,
-  "products": 7769,
-  "tolerance_brands": 1395,
-  "priced_brands": 1394,
+  "brands": 3647,
+  "in_stock_bestsellers": 3167,
+  "suggestions": 12639,
+  "products": 7775,
+  "tolerance_brands": 1388,
+  "priced_brands": 1386,
   "quality_reasons": [],
   "quality": "ok",
   "bestsellers": {
     "source": "merchant_center",
     "report_date": "2026-12-14",
-    "fetched_at": "2026-12-28T08:16:34Z"
+    "fetched_at": "2026-12-29T08:16:35Z"
   }
 }
